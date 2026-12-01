@@ -96,345 +96,21 @@
     "https://theverge.com/tech/1045337/samsung-recompose-ai-camera": 1795979699,
     "https://theverge.com/tech/1043764/amazon-alexa-photo-frame-review": 1795979703,
     "https://cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl": 1795979707,
-    "https://bbc.com/sport/rugby-union/articles/cm7021z6xze6o": 1795979711
+    "https://bbc.com/sport/rugby-union/articles/cm7021z6xze6o": 1795979711,
+    "https://cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans": 1796083514,
+    "https://cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl": 1796083518,
+    "https://cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html": 1796083522,
+    "https://cnbc.com/2026/11/29/netflix-gaming-strategy.html": 1796083525,
+    "https://bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance": 1796083529,
+    "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest": 1796083533,
+    "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts": 1796083536,
+    "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong": 1796083541,
+    "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796083545,
+    "https://theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday": 1796083551,
+    "https://bbc.com/sport/football/articles/cm3egp9x124lo": 1796083555,
+    "https://bbc.com/sport/formula1/articles/cwe85zdmgzjeo": 1796083559
   },
   "titulos": [
-    {
-      "tokens": [
-        "boost",
-        "case",
-        "casts",
-        "cnn",
-        "corruption",
-        "court",
-        "doubt",
-        "gets",
-        "legal",
-        "major",
-        "netanyahu"
-      ],
-      "ts": 1795723897
-    },
-    {
-      "tokens": [
-        "cnn",
-        "he",
-        "huang",
-        "investigation",
-        "politics",
-        "told",
-        "under",
-        "vance"
-      ],
-      "ts": 1795723901
-    },
-    {
-      "tokens": [
-        "accounts",
-        "active",
-        "donate",
-        "each",
-        "musk",
-        "pledge",
-        "share",
-        "spacex",
-        "trump"
-      ],
-      "ts": 1795723905
-    },
-    {
-      "tokens": [
-        "action",
-        "against",
-        "bet",
-        "bullish",
-        "higher",
-        "hopes",
-        "live",
-        "options",
-        "spring",
-        "traders",
-        "vix"
-      ],
-      "ts": 1795723909
-    },
-    {
-      "tokens": [
-        "bet",
-        "billion",
-        "board",
-        "dollar",
-        "lawsuits",
-        "mount",
-        "nvidias",
-        "protected",
-        "whos"
-      ],
-      "ts": 1795723912
-    },
-    {
-      "tokens": [
-        "256",
-        "ai",
-        "backs",
-        "counter",
-        "ethereum",
-        "foundation",
-        "keccak",
-        "quantum",
-        "threats"
-      ],
-      "ts": 1795723916
-    },
-    {
-      "tokens": [
-        "3",
-        "8",
-        "ahead",
-        "clouding",
-        "crypto",
-        "december",
-        "fed",
-        "inflation",
-        "meeting",
-        "outlook",
-        "rises",
-        "us"
-      ],
-      "ts": 1795723919
-    },
-    {
-      "tokens": [
-        "4",
-        "57k",
-        "bitcoin",
-        "data",
-        "drops",
-        "falls",
-        "fears",
-        "hot",
-        "nasdaq",
-        "pce",
-        "tariff",
-        "toward",
-        "us"
-      ],
-      "ts": 1795723923
-    },
-    {
-      "tokens": [
-        "1",
-        "center",
-        "data",
-        "fcc",
-        "million",
-        "off",
-        "plan",
-        "put",
-        "satellites",
-        "signs",
-        "space",
-        "spacexs"
-      ],
-      "ts": 1795723927
-    },
-    {
-      "tokens": [
-        "business",
-        "good",
-        "impunity",
-        "maybe"
-      ],
-      "ts": 1795723930
-    },
-    {
-      "tokens": [
-        "ending",
-        "gb",
-        "partnership",
-        "patten",
-        "ranked",
-        "ruthless",
-        "top"
-      ],
-      "ts": 1795723934
-    },
-    {
-      "tokens": [
-        "airfield",
-        "five",
-        "hit",
-        "jets",
-        "military",
-        "russian",
-        "strike",
-        "ukraine"
-      ],
-      "ts": 1795723937
-    },
-    {
-      "tokens": [
-        "being",
-        "claims",
-        "drunk",
-        "entirely",
-        "referee",
-        "unfounded"
-      ],
-      "ts": 1795809443
-    },
-    {
-      "tokens": [
-        "allen",
-        "faces",
-        "feature",
-        "opener",
-        "selby",
-        "set",
-        "tough",
-        "uk"
-      ],
-      "ts": 1795809447
-    },
-    {
-      "tokens": [
-        "data",
-        "demands",
-        "error",
-        "gdp",
-        "gets",
-        "higher",
-        "massive",
-        "probe",
-        "quarter",
-        "record",
-        "revision",
-        "setting",
-        "third",
-        "trump"
-      ],
-      "ts": 1795809452
-    },
-    {
-      "tokens": [
-        "beware",
-        "buyer",
-        "etfs",
-        "expose",
-        "nvidia",
-        "risks",
-        "single",
-        "stock",
-        "swings",
-        "volatile"
-      ],
-      "ts": 1795809456
-    },
-    {
-      "tokens": [
-        "buy",
-        "buyers",
-        "chinese",
-        "chip",
-        "gpus",
-        "nvidia",
-        "renters",
-        "rule",
-        "say",
-        "sources",
-        "told"
-      ],
-      "ts": 1795809460
-    },
-    {
-      "tokens": [
-        "accounts",
-        "crypto",
-        "financial",
-        "freeze",
-        "grant",
-        "moves",
-        "power",
-        "spain",
-        "watchdog"
-      ],
-      "ts": 1795809464
-    },
-    {
-      "tokens": [
-        "crypto",
-        "december",
-        "fed",
-        "hawkish",
-        "meltdown",
-        "notice",
-        "risks"
-      ],
-      "ts": 1795809467
-    },
-    {
-      "tokens": [
-        "become",
-        "bis",
-        "chief",
-        "cos",
-        "de",
-        "ecb",
-        "ft",
-        "hernandez",
-        "next",
-        "pablo",
-        "president",
-        "set"
-      ],
-      "ts": 1795809471
-    },
-    {
-      "tokens": [
-        "against",
-        "developers",
-        "gta",
-        "unionization",
-        "vi",
-        "vote"
-      ],
-      "ts": 1795809475
-    },
-    {
-      "tokens": [
-        "ai",
-        "crypto",
-        "florida",
-        "impersonate",
-        "imprisoned",
-        "man",
-        "scam",
-        "streamer",
-        "using"
-      ],
-      "ts": 1795809478
-    },
-    {
-      "tokens": [
-        "boro",
-        "different",
-        "eckert",
-        "emotion",
-        "game"
-      ],
-      "ts": 1795809483
-    },
-    {
-      "tokens": [
-        "club",
-        "fame",
-        "great",
-        "hall",
-        "inducted",
-        "tigers"
-      ],
-      "ts": 1795809486
-    },
     {
       "tokens": [
         "again",
@@ -771,6 +447,169 @@
         "win"
       ],
       "ts": 1795979711
+    },
+    {
+      "tokens": [
+        "faces",
+        "jd",
+        "reality",
+        "uncomfortable",
+        "vance"
+      ],
+      "ts": 1796083514
+    },
+    {
+      "tokens": [
+        "cnn",
+        "conservatives",
+        "eight",
+        "election",
+        "ending",
+        "far",
+        "govern",
+        "need",
+        "pm",
+        "right",
+        "sanchez",
+        "spains",
+        "win",
+        "years"
+      ],
+      "ts": 1796083518
+    },
+    {
+      "tokens": [
+        "backed",
+        "coalition",
+        "group",
+        "hit",
+        "houthi",
+        "iran",
+        "key",
+        "led",
+        "ports",
+        "saudi",
+        "strikes",
+        "targets",
+        "vows"
+      ],
+      "ts": 1796083522
+    },
+    {
+      "tokens": [
+        "gaming",
+        "maturing",
+        "netflix",
+        "off",
+        "pay",
+        "strategy"
+      ],
+      "ts": 1796083525
+    },
+    {
+      "tokens": [
+        "binance",
+        "finance",
+        "push",
+        "stock",
+        "trading",
+        "traditional",
+        "widens"
+      ],
+      "ts": 1796083529
+    },
+    {
+      "tokens": [
+        "anthropic",
+        "breakthrough",
+        "digest",
+        "hodlers",
+        "lattice",
+        "many",
+        "report",
+        "rumors",
+        "wrong"
+      ],
+      "ts": 1796083533
+    },
+    {
+      "tokens": [
+        "atm",
+        "crypto",
+        "deadline",
+        "face",
+        "january",
+        "kiosks",
+        "massachusetts",
+        "potential",
+        "report"
+      ],
+      "ts": 1796083536
+    },
+    {
+      "tokens": [
+        "accountable",
+        "agents",
+        "ai",
+        "already",
+        "can",
+        "get",
+        "money",
+        "move",
+        "they",
+        "when",
+        "wrong"
+      ],
+      "ts": 1796083541
+    },
+    {
+      "tokens": [
+        "before",
+        "congress",
+        "huang",
+        "jensen",
+        "scheduled",
+        "testify",
+        "week"
+      ],
+      "ts": 1796083545
+    },
+    {
+      "tokens": [
+        "black",
+        "bought",
+        "died",
+        "frame",
+        "friday",
+        "hisense",
+        "instead",
+        "my",
+        "so",
+        "tv"
+      ],
+      "ts": 1796083551
+    },
+    {
+      "tokens": [
+        "league",
+        "made",
+        "premier",
+        "team",
+        "troy",
+        "week"
+      ],
+      "ts": 1796083555
+    },
+    {
+      "tokens": [
+        "bad",
+        "frightening",
+        "luck",
+        "mercedes",
+        "pace",
+        "russell"
+      ],
+      "ts": 1796083559
     }
   ]
 }
