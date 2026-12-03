@@ -120,346 +120,21 @@
     "https://theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi": 1796135559,
     "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": 1796135563,
     "https://bbc.com/sport/football/articles/cmj4r1wrg8pyo": 1796135567,
-    "https://cnn.com/2026/11/30/politics/netanyahu-eisenkot-israel-regional-impact-mcgurk": 1796135571
+    "https://cnn.com/2026/11/30/politics/netanyahu-eisenkot-israel-regional-impact-mcgurk": 1796135571,
+    "https://bbc.com/news/articles/cw808xlmz5e7o": 1796257474,
+    "https://cnn.com/2026/12/01/politics/caleb-vitello-ice-training-trump": 1796257479,
+    "https://cnbc.com/2026/12/01/warren-buffett-death-live-updates.html": 1796257482,
+    "https://cnbc.com/2026/12/01/stock-market-today-live-updates.html": 1796257486,
+    "https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": 1796257490,
+    "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96": 1796257494,
+    "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date": 1796257498,
+    "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers": 1796257502,
+    "https://theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers": 1796257506,
+    "https://theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill": 1796257516,
+    "https://bbc.com/sport/snooker/articles/cwj3k808jmldo": 1796257520,
+    "https://cnn.com/2026/12/01/entertainment/michael-caine-death": 1796257525
   },
   "titulos": [
-    {
-      "tokens": [
-        "again",
-        "business",
-        "cnn",
-        "heres",
-        "oil",
-        "prices",
-        "rising"
-      ],
-      "ts": 1795892278
-    },
-    {
-      "tokens": [
-        "ally",
-        "biggest",
-        "claim",
-        "cnn",
-        "invasion",
-        "justify",
-        "key",
-        "putins",
-        "questions",
-        "russia",
-        "ukraine",
-        "uses"
-      ],
-      "ts": 1795892282
-    },
-    {
-      "tokens": [
-        "1",
-        "7",
-        "break",
-        "budget",
-        "deadlock",
-        "eu",
-        "fail",
-        "leaders",
-        "mounts",
-        "political",
-        "pressure",
-        "trillion"
-      ],
-      "ts": 1795892286
-    },
-    {
-      "tokens": [
-        "car",
-        "deals",
-        "here",
-        "high",
-        "look",
-        "prices",
-        "record",
-        "where"
-      ],
-      "ts": 1795892293
-    },
-    {
-      "tokens": [
-        "cars",
-        "durable",
-        "getting",
-        "glitching",
-        "goods",
-        "just",
-        "less",
-        "reliable",
-        "smart",
-        "sputtering",
-        "tvs",
-        "you"
-      ],
-      "ts": 1795892297
-    },
-    {
-      "tokens": [
-        "2027",
-        "blockchain",
-        "china",
-        "identity",
-        "march",
-        "regulations",
-        "rollout",
-        "sets"
-      ],
-      "ts": 1795892301
-    },
-    {
-      "tokens": [
-        "59k",
-        "anthropic",
-        "below",
-        "bitcoin",
-        "drops",
-        "joins",
-        "price",
-        "rebound",
-        "stock",
-        "tech"
-      ],
-      "ts": 1795892304
-    },
-    {
-      "tokens": [
-        "closed",
-        "coinbase",
-        "nasdaq",
-        "while",
-        "worth"
-      ],
-      "ts": 1795892308
-    },
-    {
-      "tokens": [
-        "airpods",
-        "apple",
-        "best",
-        "black",
-        "deals",
-        "friday",
-        "gear",
-        "macbooks",
-        "other"
-      ],
-      "ts": 1795892312
-    },
-    {
-      "tokens": [
-        "black",
-        "buying",
-        "deals",
-        "friday",
-        "help",
-        "laptop",
-        "now",
-        "right",
-        "rough",
-        "these"
-      ],
-      "ts": 1795892316
-    },
-    {
-      "tokens": [
-        "cnn",
-        "cow",
-        "dried",
-        "freeze",
-        "organs",
-        "people",
-        "swallowing"
-      ],
-      "ts": 1795892320
-    },
-    {
-      "tokens": [
-        "behind",
-        "cnn",
-        "iraq",
-        "post",
-        "trumps",
-        "whats"
-      ],
-      "ts": 1795892324
-    },
-    {
-      "tokens": [
-        "airline",
-        "bad",
-        "business",
-        "cnn",
-        "consolidate",
-        "further",
-        "industry",
-        "news",
-        "public",
-        "thats",
-        "traveling",
-        "us"
-      ],
-      "ts": 1795979670
-    },
-    {
-      "tokens": [
-        "case",
-        "cnn",
-        "course",
-        "flooding",
-        "golf",
-        "highlights",
-        "make",
-        "politics",
-        "renovation",
-        "trump"
-      ],
-      "ts": 1795979675
-    },
-    {
-      "tokens": [
-        "abraham",
-        "claims",
-        "denies",
-        "hormuz",
-        "iran",
-        "lincoln",
-        "strike",
-        "tolls",
-        "uss"
-      ],
-      "ts": 1795979678
-    },
-    {
-      "tokens": [
-        "coming",
-        "expectations",
-        "iran",
-        "months",
-        "oil",
-        "rising",
-        "shatter",
-        "supply",
-        "surplus",
-        "war"
-      ],
-      "ts": 1795979682
-    },
-    {
-      "tokens": [
-        "closer",
-        "election",
-        "madrid",
-        "pull",
-        "spains",
-        "trumps",
-        "washington"
-      ],
-      "ts": 1795979685
-    },
-    {
-      "tokens": [
-        "calls",
-        "delisted",
-        "family",
-        "justin",
-        "linked",
-        "sun",
-        "token",
-        "trump",
-        "wlfi"
-      ],
-      "ts": 1795979689
-    },
-    {
-      "tokens": [
-        "3",
-        "agrees",
-        "asean",
-        "cooperation",
-        "crypto",
-        "explore",
-        "initiative",
-        "payments"
-      ],
-      "ts": 1795979692
-    },
-    {
-      "tokens": [
-        "approval",
-        "asia",
-        "bhutan",
-        "binance",
-        "hub",
-        "plans",
-        "principle",
-        "receives"
-      ],
-      "ts": 1795979696
-    },
-    {
-      "tokens": [
-        "already",
-        "angle",
-        "changes",
-        "feature",
-        "photos",
-        "samsung",
-        "taken",
-        "testing",
-        "youve"
-      ],
-      "ts": 1795979699
-    },
-    {
-      "tokens": [
-        "alexa",
-        "bits",
-        "echo",
-        "frame",
-        "hate",
-        "photo",
-        "show",
-        "without",
-        "you"
-      ],
-      "ts": 1795979703
-    },
-    {
-      "tokens": [
-        "argentina",
-        "backed",
-        "bid",
-        "cnn",
-        "contested",
-        "exploration",
-        "falkland",
-        "halt",
-        "islands",
-        "loses",
-        "near",
-        "oil",
-        "uk"
-      ],
-      "ts": 1795979707
-    },
-    {
-      "tokens": [
-        "championship",
-        "end",
-        "hearty",
-        "japan",
-        "nations",
-        "wales",
-        "win"
-      ],
-      "ts": 1795979711
-    },
     {
       "tokens": [
         "faces",
@@ -790,6 +465,158 @@
         "war"
       ],
       "ts": 1796135571
+    },
+    {
+      "tokens": [
+        "accused",
+        "arms",
+        "government",
+        "israel",
+        "relationship",
+        "restrictions",
+        "uk",
+        "undermining",
+        "welsh"
+      ],
+      "ts": 1796257474
+    },
+    {
+      "tokens": [
+        "admin",
+        "agency",
+        "cnn",
+        "ex",
+        "exclusive",
+        "ice",
+        "leader",
+        "rushed",
+        "tells",
+        "training",
+        "trump"
+      ],
+      "ts": 1796257479
+    },
+    {
+      "tokens": [
+        "buffett",
+        "death",
+        "reactions",
+        "tributes",
+        "warren"
+      ],
+      "ts": 1796257482
+    },
+    {
+      "tokens": [
+        "live",
+        "market",
+        "stock",
+        "today",
+        "updates"
+      ],
+      "ts": 1796257486
+    },
+    {
+      "tokens": [
+        "96",
+        "age",
+        "billionaire",
+        "buffett",
+        "dies",
+        "investing",
+        "sage",
+        "warren"
+      ],
+      "ts": 1796257490
+    },
+    {
+      "tokens": [
+        "96",
+        "berkshire",
+        "billionaire",
+        "buffett",
+        "dies",
+        "icon",
+        "investor",
+        "warren"
+      ],
+      "ts": 1796257494
+    },
+    {
+      "tokens": [
+        "act",
+        "bowman",
+        "date",
+        "feds",
+        "genius",
+        "miss",
+        "rules",
+        "stablecoin",
+        "start",
+        "warns"
+      ],
+      "ts": 1796257498
+    },
+    {
+      "tokens": [
+        "admits",
+        "binance",
+        "delay",
+        "executive",
+        "firing",
+        "suspicious",
+        "transfers"
+      ],
+      "ts": 1796257502
+    },
+    {
+      "tokens": [
+        "bill",
+        "congress",
+        "giant",
+        "infrastructure",
+        "passed"
+      ],
+      "ts": 1796257506
+    },
+    {
+      "tokens": [
+        "congressional",
+        "gauntlet",
+        "getting",
+        "huangs",
+        "jensen",
+        "just",
+        "started"
+      ],
+      "ts": 1796257516
+    },
+    {
+      "tokens": [
+        "allen",
+        "go",
+        "long",
+        "my",
+        "recovery",
+        "return",
+        "way",
+        "wins"
+      ],
+      "ts": 1796257520
+    },
+    {
+      "tokens": [
+        "93",
+        "british",
+        "caine",
+        "cnn",
+        "dead",
+        "legend",
+        "michael",
+        "oscar",
+        "winning"
+      ],
+      "ts": 1796257525
     }
   ]
 }
