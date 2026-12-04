@@ -144,340 +144,21 @@
     "https://bbc.com/news/articles/c9j3k88vmek7o": 1796294740,
     "https://theverge.com/entertainment/1048520/spotify-wrapped-2026": 1796294744,
     "https://bbc.com/sport/football/articles/cw23jereknexo": 1796294749,
-    "https://bbc.com/sport/football/articles/c61k900r0yleo": 1796294753
+    "https://bbc.com/sport/football/articles/c61k900r0yleo": 1796294753,
+    "https://cnn.com/2026/12/02/middleeast/iran-war-strait-of-hormuz-intl": 1796405339,
+    "https://bbc.com/sport/snooker/articles/cx5y1264lg4do": 1796405344,
+    "https://cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html": 1796405348,
+    "https://cnbc.com/2026/12/03/black-friday-ai-agent-sales.html": 1796405352,
+    "https://cnbc.com/2026/12/03/tesla-spacex-merger-talk.html": 1796405356,
+    "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica": 1796405359,
+    "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels": 1796405363,
+    "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis": 1796405367,
+    "https://theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": 1796405370,
+    "https://theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer": 1796405374,
+    "https://bbc.com/sport/football/articles/cmvg2plye061o": 1796405379,
+    "https://cnn.com/2026/12/03/asia/nepal-floods-missing-declared-dead-intl": 1796405383
   },
   "titulos": [
-    {
-      "tokens": [
-        "faces",
-        "jd",
-        "reality",
-        "uncomfortable",
-        "vance"
-      ],
-      "ts": 1796083514
-    },
-    {
-      "tokens": [
-        "cnn",
-        "conservatives",
-        "eight",
-        "election",
-        "ending",
-        "far",
-        "govern",
-        "need",
-        "pm",
-        "right",
-        "sanchez",
-        "spains",
-        "win",
-        "years"
-      ],
-      "ts": 1796083518
-    },
-    {
-      "tokens": [
-        "backed",
-        "coalition",
-        "group",
-        "hit",
-        "houthi",
-        "iran",
-        "key",
-        "led",
-        "ports",
-        "saudi",
-        "strikes",
-        "targets",
-        "vows"
-      ],
-      "ts": 1796083522
-    },
-    {
-      "tokens": [
-        "gaming",
-        "maturing",
-        "netflix",
-        "off",
-        "pay",
-        "strategy"
-      ],
-      "ts": 1796083525
-    },
-    {
-      "tokens": [
-        "binance",
-        "finance",
-        "push",
-        "stock",
-        "trading",
-        "traditional",
-        "widens"
-      ],
-      "ts": 1796083529
-    },
-    {
-      "tokens": [
-        "anthropic",
-        "breakthrough",
-        "digest",
-        "hodlers",
-        "lattice",
-        "many",
-        "report",
-        "rumors",
-        "wrong"
-      ],
-      "ts": 1796083533
-    },
-    {
-      "tokens": [
-        "atm",
-        "crypto",
-        "deadline",
-        "face",
-        "january",
-        "kiosks",
-        "massachusetts",
-        "potential",
-        "report"
-      ],
-      "ts": 1796083536
-    },
-    {
-      "tokens": [
-        "accountable",
-        "agents",
-        "ai",
-        "already",
-        "can",
-        "get",
-        "money",
-        "move",
-        "they",
-        "when",
-        "wrong"
-      ],
-      "ts": 1796083541
-    },
-    {
-      "tokens": [
-        "before",
-        "congress",
-        "huang",
-        "jensen",
-        "scheduled",
-        "testify",
-        "week"
-      ],
-      "ts": 1796083545
-    },
-    {
-      "tokens": [
-        "black",
-        "bought",
-        "died",
-        "frame",
-        "friday",
-        "hisense",
-        "instead",
-        "my",
-        "so",
-        "tv"
-      ],
-      "ts": 1796083551
-    },
-    {
-      "tokens": [
-        "league",
-        "made",
-        "premier",
-        "team",
-        "troy",
-        "week"
-      ],
-      "ts": 1796083555
-    },
-    {
-      "tokens": [
-        "bad",
-        "frightening",
-        "luck",
-        "mercedes",
-        "pace",
-        "russell"
-      ],
-      "ts": 1796083559
-    },
-    {
-      "tokens": [
-        "democrats",
-        "first",
-        "impeaching",
-        "isnt",
-        "priority",
-        "say",
-        "their",
-        "trump"
-      ],
-      "ts": 1796135528
-    },
-    {
-      "tokens": [
-        "basketball",
-        "cnn",
-        "coach",
-        "conservatives",
-        "court",
-        "courts",
-        "discrimination",
-        "full",
-        "ncaa",
-        "politics",
-        "press",
-        "run",
-        "suing",
-        "supreme"
-      ],
-      "ts": 1796135532
-    },
-    {
-      "tokens": [
-        "2026",
-        "ackman",
-        "bill",
-        "bull",
-        "end",
-        "run",
-        "sees"
-      ],
-      "ts": 1796135536
-    },
-    {
-      "tokens": [
-        "ai",
-        "ceo",
-        "looms",
-        "nvidia",
-        "tear",
-        "tech",
-        "testimony",
-        "trade"
-      ],
-      "ts": 1796135540
-    },
-    {
-      "tokens": [
-        "live",
-        "most",
-        "moving",
-        "stocks",
-        "today",
-        "updates"
-      ],
-      "ts": 1796135543
-    },
-    {
-      "tokens": [
-        "1",
-        "125b",
-        "ai",
-        "center",
-        "core",
-        "data",
-        "expansion",
-        "loan",
-        "scientific",
-        "secures"
-      ],
-      "ts": 1796135547
-    },
-    {
-      "tokens": [
-        "1",
-        "195",
-        "ahead",
-        "bitcoin",
-        "buys",
-        "index",
-        "msci",
-        "removal",
-        "strategy"
-      ],
-      "ts": 1796135552
-    },
-    {
-      "tokens": [
-        "000",
-        "1",
-        "add",
-        "binance",
-        "etfs",
-        "hong",
-        "kong",
-        "listed",
-        "stocks",
-        "trading"
-      ],
-      "ts": 1796135555
-    },
-    {
-      "tokens": [
-        "000",
-        "4",
-        "amazon",
-        "eeros",
-        "inside",
-        "robots",
-        "stress",
-        "testing",
-        "warehouse",
-        "where",
-        "your"
-      ],
-      "ts": 1796135559
-    },
-    {
-      "tokens": [
-        "ai",
-        "amazon",
-        "apps",
-        "challenge",
-        "google",
-        "launches",
-        "microsoft",
-        "office"
-      ],
-      "ts": 1796135563
-    },
-    {
-      "tokens": [
-        "0",
-        "county",
-        "derby",
-        "fans",
-        "verdict",
-        "watford"
-      ],
-      "ts": 1796135567
-    },
-    {
-      "tokens": [
-        "alone",
-        "chance",
-        "cnn",
-        "couldnt",
-        "deliver",
-        "exit",
-        "give",
-        "israel",
-        "netanyahus",
-        "politics",
-        "war"
-      ],
-      "ts": 1796135571
-    },
     {
       "tokens": [
         "accused",
@@ -795,6 +476,167 @@
         "save"
       ],
       "ts": 1796294753
+    },
+    {
+      "tokens": [
+        "battle",
+        "cnn",
+        "front",
+        "hormuz",
+        "inside",
+        "irans",
+        "line",
+        "strait"
+      ],
+      "ts": 1796405339
+    },
+    {
+      "tokens": [
+        "final",
+        "quarter",
+        "set",
+        "sullivan",
+        "trump",
+        "wins"
+      ],
+      "ts": 1796405344
+    },
+    {
+      "tokens": [
+        "bet",
+        "billionaire",
+        "family",
+        "inside",
+        "offices",
+        "outside",
+        "robotics",
+        "startups",
+        "wealth"
+      ],
+      "ts": 1796405348
+    },
+    {
+      "tokens": [
+        "agents",
+        "ai",
+        "black",
+        "dud",
+        "friday",
+        "largely",
+        "popularity",
+        "sales",
+        "shopping",
+        "surge"
+      ],
+      "ts": 1796405352
+    },
+    {
+      "tokens": [
+        "aiming",
+        "announce",
+        "christmas",
+        "cnbc",
+        "merger",
+        "sources",
+        "spacex",
+        "tell",
+        "tesla"
+      ],
+      "ts": 1796405356
+    },
+    {
+      "tokens": [
+        "gets",
+        "jamaica",
+        "paid",
+        "reach",
+        "stablecoins",
+        "when"
+      ],
+      "ts": 1796405359
+    },
+    {
+      "tokens": [
+        "50",
+        "7k",
+        "8",
+        "analyst",
+        "bitcoin",
+        "bounces",
+        "key",
+        "lays",
+        "levels",
+        "low",
+        "support"
+      ],
+      "ts": 1796405363
+    },
+    {
+      "tokens": [
+        "co",
+        "crunch",
+        "director",
+        "foundation",
+        "founder",
+        "liquidity",
+        "resigns",
+        "sky"
+      ],
+      "ts": 1796405367
+    },
+    {
+      "tokens": [
+        "ai",
+        "amazon",
+        "bans",
+        "bondage",
+        "finding",
+        "kids",
+        "knives",
+        "taught",
+        "toys"
+      ],
+      "ts": 1796405370
+    },
+    {
+      "tokens": [
+        "2027",
+        "ea",
+        "first",
+        "iron",
+        "launching",
+        "man",
+        "off",
+        "shows",
+        "trailer"
+      ],
+      "ts": 1796405374
+    },
+    {
+      "tokens": [
+        "carusa",
+        "crowd",
+        "excited",
+        "prospect",
+        "record",
+        "truly"
+      ],
+      "ts": 1796405379
+    },
+    {
+      "tokens": [
+        "august",
+        "catastrophic",
+        "cnn",
+        "dead",
+        "declared",
+        "floods",
+        "missing",
+        "nepals",
+        "officially",
+        "thousands"
+      ],
+      "ts": 1796405383
     }
   ]
 }
