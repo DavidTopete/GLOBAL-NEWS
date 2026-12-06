@@ -168,327 +168,21 @@
     "https://theverge.com/entertainment/1050313/ray-gunn-review-netflix": 1796492005,
     "https://theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute": 1796492009,
     "https://cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam": 1796492013,
-    "https://bbc.com/sport/football/articles/ck3rg1en52r2o": 1796492017
+    "https://bbc.com/sport/football/articles/ck3rg1en52r2o": 1796492017,
+    "https://cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl": 1796578172,
+    "https://bbc.com/sport/snooker/live/crwy4eknjdv5t": 1796578176,
+    "https://bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom": 1796578180,
+    "https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html": 1796578183,
+    "https://cnbc.com/2026/12/05/unclaimed-money-state-databases.html": 1796578187,
+    "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security": 1796578191,
+    "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud": 1796578194,
+    "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report": 1796578198,
+    "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": 1796578201,
+    "https://bbc.com/news/articles/c6wy48yv4xw7o": 1796578205,
+    "https://bbc.com/sport/football/articles/cqx2w4jwkvv1o": 1796578209,
+    "https://bbc.com/sport/football/articles/c3pw40qpy217o": 1796578213
   },
   "titulos": [
-    {
-      "tokens": [
-        "accused",
-        "arms",
-        "government",
-        "israel",
-        "relationship",
-        "restrictions",
-        "uk",
-        "undermining",
-        "welsh"
-      ],
-      "ts": 1796257474
-    },
-    {
-      "tokens": [
-        "admin",
-        "agency",
-        "cnn",
-        "ex",
-        "exclusive",
-        "ice",
-        "leader",
-        "rushed",
-        "tells",
-        "training",
-        "trump"
-      ],
-      "ts": 1796257479
-    },
-    {
-      "tokens": [
-        "buffett",
-        "death",
-        "reactions",
-        "tributes",
-        "warren"
-      ],
-      "ts": 1796257482
-    },
-    {
-      "tokens": [
-        "live",
-        "market",
-        "stock",
-        "today",
-        "updates"
-      ],
-      "ts": 1796257486
-    },
-    {
-      "tokens": [
-        "96",
-        "age",
-        "billionaire",
-        "buffett",
-        "dies",
-        "investing",
-        "sage",
-        "warren"
-      ],
-      "ts": 1796257490
-    },
-    {
-      "tokens": [
-        "96",
-        "berkshire",
-        "billionaire",
-        "buffett",
-        "dies",
-        "icon",
-        "investor",
-        "warren"
-      ],
-      "ts": 1796257494
-    },
-    {
-      "tokens": [
-        "act",
-        "bowman",
-        "date",
-        "feds",
-        "genius",
-        "miss",
-        "rules",
-        "stablecoin",
-        "start",
-        "warns"
-      ],
-      "ts": 1796257498
-    },
-    {
-      "tokens": [
-        "admits",
-        "binance",
-        "delay",
-        "executive",
-        "firing",
-        "suspicious",
-        "transfers"
-      ],
-      "ts": 1796257502
-    },
-    {
-      "tokens": [
-        "bill",
-        "congress",
-        "giant",
-        "infrastructure",
-        "passed"
-      ],
-      "ts": 1796257506
-    },
-    {
-      "tokens": [
-        "congressional",
-        "gauntlet",
-        "getting",
-        "huangs",
-        "jensen",
-        "just",
-        "started"
-      ],
-      "ts": 1796257516
-    },
-    {
-      "tokens": [
-        "allen",
-        "go",
-        "long",
-        "my",
-        "recovery",
-        "return",
-        "way",
-        "wins"
-      ],
-      "ts": 1796257520
-    },
-    {
-      "tokens": [
-        "93",
-        "british",
-        "caine",
-        "cnn",
-        "dead",
-        "legend",
-        "michael",
-        "oscar",
-        "winning"
-      ],
-      "ts": 1796257525
-    },
-    {
-      "tokens": [
-        "americans",
-        "change",
-        "chuck",
-        "got",
-        "instead",
-        "schumer",
-        "they",
-        "voted"
-      ],
-      "ts": 1796294710
-    },
-    {
-      "tokens": [
-        "allies",
-        "arctic",
-        "pentagon",
-        "proposes",
-        "push",
-        "security",
-        "spend",
-        "strategy",
-        "would"
-      ],
-      "ts": 1796294714
-    },
-    {
-      "tokens": [
-        "10",
-        "5",
-        "above",
-        "ahead",
-        "data",
-        "holds",
-        "jobs",
-        "look",
-        "traders",
-        "treasury",
-        "year",
-        "yield"
-      ],
-      "ts": 1796294718
-    },
-    {
-      "tokens": [
-        "blockade",
-        "curb",
-        "democrats",
-        "funds",
-        "iran",
-        "move",
-        "oil",
-        "past",
-        "senate",
-        "slips",
-        "war"
-      ],
-      "ts": 1796294722
-    },
-    {
-      "tokens": [
-        "attacks",
-        "extend",
-        "gains",
-        "hormuz",
-        "oil",
-        "prices",
-        "shipping",
-        "strait"
-      ],
-      "ts": 1796294726
-    },
-    {
-      "tokens": [
-        "backed",
-        "depeg",
-        "faces",
-        "liberty",
-        "occ",
-        "review",
-        "trump",
-        "usd1",
-        "world"
-      ],
-      "ts": 1796294729
-    },
-    {
-      "tokens": [
-        "95",
-        "bitcoin",
-        "claims",
-        "computing",
-        "costs",
-        "cut",
-        "fireblocks",
-        "quantum",
-        "safe"
-      ],
-      "ts": 1796294733
-    },
-    {
-      "tokens": [
-        "25",
-        "bitcoin",
-        "etf",
-        "face",
-        "holders",
-        "losses",
-        "nears",
-        "outflow",
-        "record",
-        "streak"
-      ],
-      "ts": 1796294737
-    },
-    {
-      "tokens": [
-        "account",
-        "bank",
-        "britons",
-        "case",
-        "cyber",
-        "open",
-        "second",
-        "shutdown",
-        "told"
-      ],
-      "ts": 1796294740
-    },
-    {
-      "tokens": [
-        "2026",
-        "artists",
-        "favorite",
-        "ships",
-        "spotify",
-        "wrapped",
-        "you",
-        "your"
-      ],
-      "ts": 1796294744
-    },
-    {
-      "tokens": [
-        "boss",
-        "coach",
-        "coleman",
-        "ex",
-        "head",
-        "lithuania",
-        "named",
-        "wales"
-      ],
-      "ts": 1796294749
-    },
-    {
-      "tokens": [
-        "boy",
-        "chelsea",
-        "emegha",
-        "poster",
-        "save"
-      ],
-      "ts": 1796294753
-    },
     {
       "tokens": [
         "battle",
@@ -827,6 +521,181 @@
         "swans"
       ],
       "ts": 1796492017
+    },
+    {
+      "tokens": [
+        "000",
+        "600",
+        "chief",
+        "cnn",
+        "killed",
+        "mi6",
+        "rare",
+        "russian",
+        "speech",
+        "troops",
+        "ukraine",
+        "war"
+      ],
+      "ts": 1796578172
+    },
+    {
+      "tokens": [
+        "championship",
+        "chang",
+        "final",
+        "first",
+        "semi",
+        "trump",
+        "uk",
+        "watch"
+      ],
+      "ts": 1796578176
+    },
+    {
+      "tokens": [
+        "boom",
+        "crypto",
+        "streets",
+        "tech",
+        "wall",
+        "warning",
+        "wreckage"
+      ],
+      "ts": 1796578180
+    },
+    {
+      "tokens": [
+        "000",
+        "41",
+        "ai",
+        "below",
+        "bitcoin",
+        "cut",
+        "encryption",
+        "fears",
+        "half",
+        "month",
+        "one",
+        "trades"
+      ],
+      "ts": 1796578183
+    },
+    {
+      "tokens": [
+        "000",
+        "250",
+        "30",
+        "cousin",
+        "fundsit",
+        "he",
+        "missing",
+        "money",
+        "my",
+        "nearly",
+        "now",
+        "passion",
+        "people",
+        "reuniting",
+        "their",
+        "told",
+        "unclaimed"
+      ],
+      "ts": 1796578187
+    },
+    {
+      "tokens": [
+        "announces",
+        "binance",
+        "blockchain",
+        "post",
+        "quantum",
+        "security",
+        "upgrade"
+      ],
+      "ts": 1796578191
+    },
+    {
+      "tokens": [
+        "6m",
+        "bronx",
+        "charged",
+        "coinbase",
+        "crypto",
+        "fraud",
+        "impersonation",
+        "man",
+        "theft"
+      ],
+      "ts": 1796578194
+    },
+    {
+      "tokens": [
+        "25m",
+        "backed",
+        "bitcoin",
+        "call",
+        "cover",
+        "loan",
+        "margin",
+        "media",
+        "report",
+        "transfers",
+        "trump"
+      ],
+      "ts": 1796578198
+    },
+    {
+      "tokens": [
+        "cameron",
+        "ceo",
+        "odyssey",
+        "oliver",
+        "robot",
+        "train",
+        "your"
+      ],
+      "ts": 1796578201
+    },
+    {
+      "tokens": [
+        "ai",
+        "anthropic",
+        "control",
+        "extinction",
+        "human",
+        "investor",
+        "keep",
+        "risk",
+        "under",
+        "warns"
+      ],
+      "ts": 1796578205
+    },
+    {
+      "tokens": [
+        "intensity",
+        "iraola",
+        "lethargic",
+        "liverpool",
+        "maintain",
+        "struggle"
+      ],
+      "ts": 1796578209
+    },
+    {
+      "tokens": [
+        "barcola",
+        "caicedo",
+        "chelsea",
+        "liverpool",
+        "nightmare",
+        "player",
+        "ratings",
+        "runs",
+        "show"
+      ],
+      "ts": 1796578213
     }
   ]
 }
