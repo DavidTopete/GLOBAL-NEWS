@@ -180,170 +180,21 @@
     "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": 1796578201,
     "https://bbc.com/news/articles/c6wy48yv4xw7o": 1796578205,
     "https://bbc.com/sport/football/articles/cqx2w4jwkvv1o": 1796578209,
-    "https://bbc.com/sport/football/articles/c3pw40qpy217o": 1796578213
+    "https://bbc.com/sport/football/articles/c3pw40qpy217o": 1796578213,
+    "https://cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire": 1796681448,
+    "https://bbc.com/sport/snooker/articles/cw30gr3ge4zpo": 1796681451,
+    "https://cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html": 1796681455,
+    "https://cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html": 1796681459,
+    "https://cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html": 1796681463,
+    "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank": 1796681467,
+    "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": 1796681471,
+    "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat": 1796681475,
+    "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796681479,
+    "https://theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died": 1796681484,
+    "https://bbc.com/sport/football/articles/cwq6ej2d6qmno": 1796681488,
+    "https://bbc.com/sport/formula1/articles/cm0qj9d40377o": 1796681492
   },
   "titulos": [
-    {
-      "tokens": [
-        "battle",
-        "cnn",
-        "front",
-        "hormuz",
-        "inside",
-        "irans",
-        "line",
-        "strait"
-      ],
-      "ts": 1796405339
-    },
-    {
-      "tokens": [
-        "final",
-        "quarter",
-        "set",
-        "sullivan",
-        "trump",
-        "wins"
-      ],
-      "ts": 1796405344
-    },
-    {
-      "tokens": [
-        "bet",
-        "billionaire",
-        "family",
-        "inside",
-        "offices",
-        "outside",
-        "robotics",
-        "startups",
-        "wealth"
-      ],
-      "ts": 1796405348
-    },
-    {
-      "tokens": [
-        "agents",
-        "ai",
-        "black",
-        "dud",
-        "friday",
-        "largely",
-        "popularity",
-        "sales",
-        "shopping",
-        "surge"
-      ],
-      "ts": 1796405352
-    },
-    {
-      "tokens": [
-        "aiming",
-        "announce",
-        "christmas",
-        "cnbc",
-        "merger",
-        "sources",
-        "spacex",
-        "tell",
-        "tesla"
-      ],
-      "ts": 1796405356
-    },
-    {
-      "tokens": [
-        "gets",
-        "jamaica",
-        "paid",
-        "reach",
-        "stablecoins",
-        "when"
-      ],
-      "ts": 1796405359
-    },
-    {
-      "tokens": [
-        "50",
-        "7k",
-        "8",
-        "analyst",
-        "bitcoin",
-        "bounces",
-        "key",
-        "lays",
-        "levels",
-        "low",
-        "support"
-      ],
-      "ts": 1796405363
-    },
-    {
-      "tokens": [
-        "co",
-        "crunch",
-        "director",
-        "foundation",
-        "founder",
-        "liquidity",
-        "resigns",
-        "sky"
-      ],
-      "ts": 1796405367
-    },
-    {
-      "tokens": [
-        "ai",
-        "amazon",
-        "bans",
-        "bondage",
-        "finding",
-        "kids",
-        "knives",
-        "taught",
-        "toys"
-      ],
-      "ts": 1796405370
-    },
-    {
-      "tokens": [
-        "2027",
-        "ea",
-        "first",
-        "iron",
-        "launching",
-        "man",
-        "off",
-        "shows",
-        "trailer"
-      ],
-      "ts": 1796405374
-    },
-    {
-      "tokens": [
-        "carusa",
-        "crowd",
-        "excited",
-        "prospect",
-        "record",
-        "truly"
-      ],
-      "ts": 1796405379
-    },
-    {
-      "tokens": [
-        "august",
-        "catastrophic",
-        "cnn",
-        "dead",
-        "declared",
-        "floods",
-        "missing",
-        "nepals",
-        "officially",
-        "thousands"
-      ],
-      "ts": 1796405383
-    },
     {
       "tokens": [
         "across",
@@ -696,6 +547,178 @@
         "show"
       ],
       "ts": 1796578213
+    },
+    {
+      "tokens": [
+        "cnn",
+        "downed",
+        "fighter",
+        "fire",
+        "friendly",
+        "hormuz",
+        "jet",
+        "likely",
+        "military",
+        "near",
+        "politics",
+        "strait",
+        "us"
+      ],
+      "ts": 1796681448
+    },
+    {
+      "tokens": [
+        "clash",
+        "face",
+        "masters",
+        "mouth",
+        "sullivan",
+        "watering",
+        "wilson"
+      ],
+      "ts": 1796681451
+    },
+    {
+      "tokens": [
+        "5",
+        "bills",
+        "college",
+        "coming",
+        "due",
+        "first",
+        "grads",
+        "here",
+        "loan",
+        "prepare",
+        "recent",
+        "steps",
+        "student"
+      ],
+      "ts": 1796681455
+    },
+    {
+      "tokens": [
+        "23",
+        "5",
+        "begin",
+        "closer",
+        "continuous",
+        "equity",
+        "ever",
+        "exchanges",
+        "market",
+        "moving",
+        "stock",
+        "trading"
+      ],
+      "ts": 1796681459
+    },
+    {
+      "tokens": [
+        "30",
+        "austen",
+        "bookstore",
+        "draw",
+        "events",
+        "her",
+        "jane",
+        "landscaping",
+        "old",
+        "readers",
+        "started",
+        "themed",
+        "thousands",
+        "trailernow",
+        "year"
+      ],
+      "ts": 1796681463
+    },
+    {
+      "tokens": [
+        "approval",
+        "bank",
+        "conditional",
+        "national",
+        "occ",
+        "payward",
+        "trust",
+        "us",
+        "wins"
+      ],
+      "ts": 1796681467
+    },
+    {
+      "tokens": [
+        "defi",
+        "frances",
+        "leave",
+        "liability",
+        "paying",
+        "platforms",
+        "proposal"
+      ],
+      "ts": 1796681471
+    },
+    {
+      "tokens": [
+        "anthropic",
+        "cryptography",
+        "faces",
+        "immediate",
+        "no",
+        "openai",
+        "say",
+        "threat",
+        "weaknesses"
+      ],
+      "ts": 1796681475
+    },
+    {
+      "tokens": [
+        "agents",
+        "ai",
+        "app",
+        "apple",
+        "build",
+        "store"
+      ],
+      "ts": 1796681479
+    },
+    {
+      "tokens": [
+        "cd",
+        "died",
+        "father",
+        "uncredited"
+      ],
+      "ts": 1796681484
+    },
+    {
+      "tokens": [
+        "league",
+        "made",
+        "premier",
+        "team",
+        "troy",
+        "week"
+      ],
+      "ts": 1796681488
+    },
+    {
+      "tokens": [
+        "drives",
+        "emotions",
+        "great",
+        "he",
+        "his",
+        "major",
+        "makes",
+        "one",
+        "overwhelm",
+        "statement",
+        "verstappen"
+      ],
+      "ts": 1796681492
     }
   ]
 }
