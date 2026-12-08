@@ -192,187 +192,21 @@
     "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796681479,
     "https://theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died": 1796681484,
     "https://bbc.com/sport/football/articles/cwq6ej2d6qmno": 1796681488,
-    "https://bbc.com/sport/formula1/articles/cm0qj9d40377o": 1796681492
+    "https://bbc.com/sport/formula1/articles/cm0qj9d40377o": 1796681492,
+    "https://cnn.com/2026/12/07/middleeast/who-is-gadi-eisenkot-israel-netanyahu-intl": 1796763423,
+    "https://cnn.com/2026/12/07/investing/trump-nvidia-jensen-huang-stake": 1796763427,
+    "https://cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html": 1796763431,
+    "https://cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html": 1796763435,
+    "https://cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html": 1796763439,
+    "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": 1796763443,
+    "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack": 1796763446,
+    "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption": 1796763450,
+    "https://theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council": 1796763453,
+    "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": 1796763457,
+    "https://cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images": 1796763461,
+    "https://bbc.com/sport/football/articles/cm93ren7vdx4o": 1796763465
   },
   "titulos": [
-    {
-      "tokens": [
-        "across",
-        "anti",
-        "called",
-        "cnn",
-        "day",
-        "gather",
-        "government",
-        "hezbollah",
-        "lebanon",
-        "protesters",
-        "rage"
-      ],
-      "ts": 1796491974
-    },
-    {
-      "tokens": [
-        "cnn",
-        "concedes",
-        "faltered",
-        "huang",
-        "lawmakers",
-        "live",
-        "politics",
-        "questions",
-        "tough",
-        "trump",
-        "updates"
-      ],
-      "ts": 1796491978
-    },
-    {
-      "tokens": [
-        "because",
-        "best",
-        "buffett",
-        "buying",
-        "him",
-        "his",
-        "home",
-        "investmentsbut",
-        "made",
-        "money",
-        "much",
-        "one",
-        "warren"
-      ],
-      "ts": 1796491982
-    },
-    {
-      "tokens": [
-        "account",
-        "aware",
-        "changes",
-        "clients",
-        "fidelity",
-        "long",
-        "push",
-        "rivals",
-        "schwab",
-        "short",
-        "some",
-        "tax",
-        "toward",
-        "wealthy"
-      ],
-      "ts": 1796491987
-    },
-    {
-      "tokens": [
-        "000",
-        "7",
-        "adia",
-        "banks",
-        "crore",
-        "first",
-        "fundraising",
-        "idfc",
-        "led",
-        "warburg"
-      ],
-      "ts": 1796491990
-    },
-    {
-      "tokens": [
-        "000",
-        "6",
-        "ahead",
-        "decision",
-        "economy",
-        "fed",
-        "jobs",
-        "loses",
-        "november",
-        "rate",
-        "us"
-      ],
-      "ts": 1796491995
-    },
-    {
-      "tokens": [
-        "50k",
-        "bitcoin",
-        "defends",
-        "ignore",
-        "jobs",
-        "miss",
-        "nvidia",
-        "stocks",
-        "us",
-        "woes"
-      ],
-      "ts": 1796491998
-    },
-    {
-      "tokens": [
-        "17",
-        "average",
-        "bitcoin",
-        "clocks",
-        "espresso",
-        "quantum",
-        "resistant",
-        "second",
-        "test"
-      ],
-      "ts": 1796492002
-    },
-    {
-      "tokens": [
-        "caper",
-        "director",
-        "fi",
-        "incredibles",
-        "made",
-        "netflix",
-        "sci",
-        "slick"
-      ],
-      "ts": 1796492005
-    },
-    {
-      "tokens": [
-        "compute",
-        "does",
-        "huangs",
-        "jensen",
-        "testimony"
-      ],
-      "ts": 1796492009
-    },
-    {
-      "tokens": [
-        "cnn",
-        "cuba",
-        "fighter",
-        "flight",
-        "havana",
-        "jet",
-        "mystery",
-        "planes",
-        "scrambles"
-      ],
-      "ts": 1796492013
-    },
-    {
-      "tokens": [
-        "boss",
-        "brighton",
-        "data",
-        "helped",
-        "hire",
-        "style",
-        "swans"
-      ],
-      "ts": 1796492017
-    },
     {
       "tokens": [
         "000",
@@ -719,6 +553,174 @@
         "verstappen"
       ],
       "ts": 1796681492
+    },
+    {
+      "tokens": [
+        "cnn",
+        "eisenkot",
+        "end",
+        "era",
+        "gadi",
+        "israeli",
+        "netanyahu",
+        "politician"
+      ],
+      "ts": 1796763423
+    },
+    {
+      "tokens": [
+        "business",
+        "cnn",
+        "flag",
+        "huge",
+        "include",
+        "nvidia",
+        "ownership",
+        "push",
+        "red",
+        "soon",
+        "state",
+        "trumps",
+        "unprecedented"
+      ],
+      "ts": 1796763427
+    },
+    {
+      "tokens": [
+        "comes",
+        "easy",
+        "fed",
+        "harder",
+        "increase",
+        "interest",
+        "looming",
+        "next",
+        "part",
+        "rate"
+      ],
+      "ts": 1796763431
+    },
+    {
+      "tokens": [
+        "caught",
+        "deal",
+        "fail",
+        "holding",
+        "kalshi",
+        "merger",
+        "spacex",
+        "talks",
+        "tesla",
+        "tickets",
+        "traders",
+        "worthless"
+      ],
+      "ts": 1796763435
+    },
+    {
+      "tokens": [
+        "9",
+        "borrowers",
+        "dec",
+        "fed",
+        "here",
+        "interest",
+        "likely",
+        "means",
+        "raise",
+        "rates"
+      ],
+      "ts": 1796763439
+    },
+    {
+      "tokens": [
+        "asks",
+        "betting",
+        "case",
+        "court",
+        "hold",
+        "kalshi",
+        "off",
+        "sports",
+        "supreme"
+      ],
+      "ts": 1796763443
+    },
+    {
+      "tokens": [
+        "attacks",
+        "back",
+        "bitcoin",
+        "blackrock",
+        "fidelity",
+        "plan",
+        "quantum",
+        "shield"
+      ],
+      "ts": 1796763446
+    },
+    {
+      "tokens": [
+        "clear",
+        "cz",
+        "deadlines",
+        "disruption",
+        "quantum",
+        "security",
+        "short",
+        "term",
+        "urges",
+        "warns"
+      ],
+      "ts": 1796763450
+    },
+    {
+      "tokens": [
+        "came",
+        "city",
+        "council",
+        "techlash",
+        "year"
+      ],
+      "ts": 1796763453
+    },
+    {
+      "tokens": [
+        "agents",
+        "ai",
+        "connect",
+        "microsoft",
+        "nvidia",
+        "openai",
+        "team"
+      ],
+      "ts": 1796763457
+    },
+    {
+      "tokens": [
+        "cnn",
+        "first",
+        "images",
+        "invisible",
+        "nasa",
+        "releases",
+        "roman",
+        "telescopes",
+        "universe"
+      ],
+      "ts": 1796763461
+    },
+    {
+      "tokens": [
+        "coleman",
+        "led",
+        "lithuania",
+        "memories",
+        "role",
+        "shock",
+        "wales"
+      ],
+      "ts": 1796763465
     }
   ]
 }
