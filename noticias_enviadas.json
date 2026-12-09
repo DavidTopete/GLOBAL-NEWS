@@ -204,184 +204,21 @@
     "https://theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council": 1796763453,
     "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": 1796763457,
     "https://cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images": 1796763461,
-    "https://bbc.com/sport/football/articles/cm93ren7vdx4o": 1796763465
+    "https://bbc.com/sport/football/articles/cm93ren7vdx4o": 1796763465,
+    "https://cnn.com/2026/12/08/politics/trump-friendly-fire-pentagon-rebrand": 1796859881,
+    "https://bbc.com/sport/mixed-martial-arts/articles/crkgvplj2q73o": 1796859885,
+    "https://cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html": 1796859889,
+    "https://cnbc.com/2026/12/08/stock-market-today-live-updates.html": 1796859893,
+    "https://cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html": 1796859897,
+    "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy": 1796859900,
+    "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens": 1796859904,
+    "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin": 1796859907,
+    "https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": 1796859911,
+    "https://theverge.com/tech/1052352/apple-robot-homeview": 1796859915,
+    "https://bbc.com/sport/formula1/articles/cxyvd2n44mjzo": 1796859919,
+    "https://cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk": 1796859923
   },
   "titulos": [
-    {
-      "tokens": [
-        "000",
-        "600",
-        "chief",
-        "cnn",
-        "killed",
-        "mi6",
-        "rare",
-        "russian",
-        "speech",
-        "troops",
-        "ukraine",
-        "war"
-      ],
-      "ts": 1796578172
-    },
-    {
-      "tokens": [
-        "championship",
-        "chang",
-        "final",
-        "first",
-        "semi",
-        "trump",
-        "uk",
-        "watch"
-      ],
-      "ts": 1796578176
-    },
-    {
-      "tokens": [
-        "boom",
-        "crypto",
-        "streets",
-        "tech",
-        "wall",
-        "warning",
-        "wreckage"
-      ],
-      "ts": 1796578180
-    },
-    {
-      "tokens": [
-        "000",
-        "41",
-        "ai",
-        "below",
-        "bitcoin",
-        "cut",
-        "encryption",
-        "fears",
-        "half",
-        "month",
-        "one",
-        "trades"
-      ],
-      "ts": 1796578183
-    },
-    {
-      "tokens": [
-        "000",
-        "250",
-        "30",
-        "cousin",
-        "fundsit",
-        "he",
-        "missing",
-        "money",
-        "my",
-        "nearly",
-        "now",
-        "passion",
-        "people",
-        "reuniting",
-        "their",
-        "told",
-        "unclaimed"
-      ],
-      "ts": 1796578187
-    },
-    {
-      "tokens": [
-        "announces",
-        "binance",
-        "blockchain",
-        "post",
-        "quantum",
-        "security",
-        "upgrade"
-      ],
-      "ts": 1796578191
-    },
-    {
-      "tokens": [
-        "6m",
-        "bronx",
-        "charged",
-        "coinbase",
-        "crypto",
-        "fraud",
-        "impersonation",
-        "man",
-        "theft"
-      ],
-      "ts": 1796578194
-    },
-    {
-      "tokens": [
-        "25m",
-        "backed",
-        "bitcoin",
-        "call",
-        "cover",
-        "loan",
-        "margin",
-        "media",
-        "report",
-        "transfers",
-        "trump"
-      ],
-      "ts": 1796578198
-    },
-    {
-      "tokens": [
-        "cameron",
-        "ceo",
-        "odyssey",
-        "oliver",
-        "robot",
-        "train",
-        "your"
-      ],
-      "ts": 1796578201
-    },
-    {
-      "tokens": [
-        "ai",
-        "anthropic",
-        "control",
-        "extinction",
-        "human",
-        "investor",
-        "keep",
-        "risk",
-        "under",
-        "warns"
-      ],
-      "ts": 1796578205
-    },
-    {
-      "tokens": [
-        "intensity",
-        "iraola",
-        "lethargic",
-        "liverpool",
-        "maintain",
-        "struggle"
-      ],
-      "ts": 1796578209
-    },
-    {
-      "tokens": [
-        "barcola",
-        "caicedo",
-        "chelsea",
-        "liverpool",
-        "nightmare",
-        "player",
-        "ratings",
-        "runs",
-        "show"
-      ],
-      "ts": 1796578213
-    },
     {
       "tokens": [
         "cnn",
@@ -721,6 +558,156 @@
         "wales"
       ],
       "ts": 1796763465
+    },
+    {
+      "tokens": [
+        "fire",
+        "friendly",
+        "problem",
+        "rebrand",
+        "trumps"
+      ],
+      "ts": 1796859881
+    },
+    {
+      "tokens": [
+        "apologised",
+        "hokit",
+        "insults",
+        "obamas",
+        "white"
+      ],
+      "ts": 1796859885
+    },
+    {
+      "tokens": [
+        "barra",
+        "ceo",
+        "downplays",
+        "gm",
+        "immediate",
+        "leave",
+        "mary",
+        "no",
+        "plans",
+        "retirement",
+        "she"
+      ],
+      "ts": 1796859889
+    },
+    {
+      "tokens": [
+        "live",
+        "market",
+        "stock",
+        "today",
+        "updates"
+      ],
+      "ts": 1796859893
+    },
+    {
+      "tokens": [
+        "category",
+        "declining",
+        "exit",
+        "footwear",
+        "lululemon",
+        "reports",
+        "sales"
+      ],
+      "ts": 1796859897
+    },
+    {
+      "tokens": [
+        "18",
+        "bitcoin",
+        "buy",
+        "empties",
+        "first",
+        "gamestop",
+        "holdings",
+        "less",
+        "months"
+      ],
+      "ts": 1796859900
+    },
+    {
+      "tokens": [
+        "before",
+        "crypto",
+        "deals",
+        "end",
+        "exchange",
+        "eyes",
+        "funding",
+        "nexo",
+        "tightens",
+        "two",
+        "year"
+      ],
+      "ts": 1796859904
+    },
+    {
+      "tokens": [
+        "defi",
+        "ethena",
+        "labs",
+        "plans",
+        "reach",
+        "stake",
+        "tether",
+        "widen"
+      ],
+      "ts": 1796859907
+    },
+    {
+      "tokens": [
+        "anthropic",
+        "blocks",
+        "claude",
+        "crack",
+        "cybersecurity",
+        "encryption",
+        "research"
+      ],
+      "ts": 1796859911
+    },
+    {
+      "tokens": [
+        "apples",
+        "homeview",
+        "launch",
+        "next",
+        "robot",
+        "year"
+      ],
+      "ts": 1796859915
+    },
+    {
+      "tokens": [
+        "comment",
+        "despite",
+        "hamilton",
+        "hypocrite",
+        "keep",
+        "musk",
+        "speaking"
+      ],
+      "ts": 1796859919
+    },
+    {
+      "tokens": [
+        "build",
+        "cnn",
+        "crowdfunding",
+        "his",
+        "jong",
+        "kim",
+        "turns",
+        "un",
+        "warships"
+      ],
+      "ts": 1796859923
     }
   ]
 }
