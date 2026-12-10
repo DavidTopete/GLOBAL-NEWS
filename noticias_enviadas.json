@@ -216,7 +216,19 @@
     "https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": 1796859911,
     "https://theverge.com/tech/1052352/apple-robot-homeview": 1796859915,
     "https://bbc.com/sport/formula1/articles/cxyvd2n44mjzo": 1796859919,
-    "https://cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk": 1796859923
+    "https://cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk": 1796859923,
+    "https://bbc.com/news/articles/cm04w2vdw7d0o": 1796913160,
+    "https://cnn.com/2026/12/09/us/video/large-snow-globe-depicting-trump-and-epstein-appears-in-new-york-digvid-vrtc": 1796913164,
+    "https://cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html": 1796913167,
+    "https://cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html": 1796913171,
+    "https://cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html": 1796913176,
+    "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines": 1796913179,
+    "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027": 1796913183,
+    "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time": 1796913187,
+    "https://theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796913191,
+    "https://theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production": 1796913194,
+    "https://bbc.com/sport/football/articles/ck79244559y1o": 1796913198,
+    "https://bbc.com/sport/football/articles/cr1ew2q0l65qo": 1796913201
   },
   "titulos": [
     {
@@ -708,6 +720,154 @@
         "warships"
       ],
       "ts": 1796859923
+    },
+    {
+      "tokens": [
+        "flu",
+        "gas",
+        "iran",
+        "outbreak",
+        "public",
+        "shortages",
+        "shutdown"
+      ],
+      "ts": 1796913160
+    },
+    {
+      "tokens": [
+        "appears",
+        "cnn",
+        "depicting",
+        "epstein",
+        "globe",
+        "large",
+        "snow",
+        "trump",
+        "york"
+      ],
+      "ts": 1796913164
+    },
+    {
+      "tokens": [
+        "flu",
+        "fuel",
+        "iran",
+        "nationwide",
+        "orders",
+        "shortages",
+        "shutdown",
+        "surge"
+      ],
+      "ts": 1796913167
+    },
+    {
+      "tokens": [
+        "harbor",
+        "investment",
+        "safe"
+      ],
+      "ts": 1796913171
+    },
+    {
+      "tokens": [
+        "again",
+        "defy",
+        "fed",
+        "liesman",
+        "rates",
+        "set",
+        "trump",
+        "warsh"
+      ],
+      "ts": 1796913176
+    },
+    {
+      "tokens": [
+        "37",
+        "attack",
+        "bitcoin",
+        "google",
+        "machines",
+        "needs",
+        "quantum",
+        "researchers",
+        "scenario"
+      ],
+      "ts": 1796913179
+    },
+    {
+      "tokens": [
+        "back",
+        "bitmine",
+        "debate",
+        "decentralization",
+        "defi",
+        "ethereum",
+        "foundation",
+        "group",
+        "policy",
+        "regulators"
+      ],
+      "ts": 1796913183
+    },
+    {
+      "tokens": [
+        "bitcoins",
+        "pqai",
+        "race",
+        "time",
+        "upgrade"
+      ],
+      "ts": 1796913187
+    },
+    {
+      "tokens": [
+        "500",
+        "ai",
+        "governor",
+        "help",
+        "made",
+        "reforms",
+        "she",
+        "york"
+      ],
+      "ts": 1796913191
+    },
+    {
+      "tokens": [
+        "bringing",
+        "claude",
+        "evs",
+        "openai",
+        "orders",
+        "rivian",
+        "route",
+        "starbucks",
+        "timed",
+        "voice"
+      ],
+      "ts": 1796913194
+    },
+    {
+      "tokens": [
+        "34",
+        "aged",
+        "denmark",
+        "eriksen",
+        "midfielder",
+        "retires"
+      ],
+      "ts": 1796913198
+    },
+    {
+      "tokens": [
+        "absence",
+        "clement",
+        "cloud",
+        "mclean",
+        "norwich"
+      ],
+      "ts": 1796913201
     }
   ]
 }
