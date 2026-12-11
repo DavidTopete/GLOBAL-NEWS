@@ -240,7 +240,19 @@
     "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796954717,
     "https://bbc.com/news/articles/cw62pd2vdv0go": 1796954721,
     "https://bbc.com/sport/football/articles/c9m2jp2zg5y3o": 1796954725,
-    "https://bbc.com/news/articles/c68943jnvq82o": 1796954729
+    "https://bbc.com/news/articles/c68943jnvq82o": 1796954729,
+    "https://cnn.com/2026/12/10/economy/us-inflation-cpi-consumer-prices-november": 1797013257,
+    "https://cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl": 1797013262,
+    "https://cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html": 1797013266,
+    "https://cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html": 1797013270,
+    "https://cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html": 1797013274,
+    "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue": 1797013277,
+    "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets": 1797013283,
+    "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets": 1797013286,
+    "https://theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": 1797013290,
+    "https://theverge.com/policy/1053752/fcc-brendan-carr-china-bans": 1797013295,
+    "https://bbc.com/sport/football/articles/c6regl995y24o": 1797013299,
+    "https://cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl": 1797013303
   },
   "titulos": [
     {
@@ -876,6 +888,178 @@
         "zelensky"
       ],
       "ts": 1796954729
+    },
+    {
+      "tokens": [
+        "business",
+        "cnn",
+        "consumer",
+        "fell",
+        "first",
+        "five",
+        "gas",
+        "months",
+        "november",
+        "prices",
+        "time",
+        "tumbled"
+      ],
+      "ts": 1797013257
+    },
+    {
+      "tokens": [
+        "annual",
+        "cnn",
+        "conference",
+        "end",
+        "epic",
+        "melania",
+        "nukes",
+        "putin",
+        "talks",
+        "trump",
+        "ukraine",
+        "year"
+      ],
+      "ts": 1797013262
+    },
+    {
+      "tokens": [
+        "ai",
+        "buildout",
+        "four",
+        "next",
+        "play",
+        "power",
+        "related",
+        "stage",
+        "stocks",
+        "sullivan"
+      ],
+      "ts": 1797013266
+    },
+    {
+      "tokens": [
+        "2026",
+        "breakdown",
+        "chart",
+        "here",
+        "inflation",
+        "november",
+        "one"
+      ],
+      "ts": 1797013270
+    },
+    {
+      "tokens": [
+        "55",
+        "face",
+        "inside",
+        "mamdanis",
+        "nearly",
+        "plan",
+        "rate",
+        "tax",
+        "under",
+        "wealth",
+        "wealthy",
+        "yorkers"
+      ],
+      "ts": 1797013274
+    },
+    {
+      "tokens": [
+        "2027",
+        "nasdaq",
+        "plans",
+        "push",
+        "steps",
+        "stock",
+        "tokenization",
+        "trading",
+        "venue"
+      ],
+      "ts": 1797013277
+    },
+    {
+      "tokens": [
+        "3",
+        "7",
+        "battered",
+        "crypto",
+        "holds",
+        "inflation",
+        "little",
+        "markets",
+        "offers",
+        "relief",
+        "us"
+      ],
+      "ts": 1797013283
+    },
+    {
+      "tokens": [
+        "47k",
+        "bitcoin",
+        "data",
+        "fed",
+        "inflation",
+        "markets",
+        "outlook",
+        "sinks",
+        "us",
+        "weigh"
+      ],
+      "ts": 1797013286
+    },
+    {
+      "tokens": [
+        "cryptography",
+        "normies"
+      ],
+      "ts": 1797013290
+    },
+    {
+      "tokens": [
+        "bans",
+        "brendan",
+        "carr",
+        "chair",
+        "china",
+        "coming",
+        "fcc",
+        "indicates",
+        "tech"
+      ],
+      "ts": 1797013295
+    },
+    {
+      "tokens": [
+        "cup",
+        "discover",
+        "fate",
+        "off",
+        "play",
+        "sides",
+        "six",
+        "women",
+        "world"
+      ],
+      "ts": 1797013299
+    },
+    {
+      "tokens": [
+        "banned",
+        "citizens",
+        "cnn",
+        "country",
+        "entire",
+        "first",
+        "time",
+        "uk",
+        "visiting"
+      ],
+      "ts": 1797013303
     }
   ]
 }
