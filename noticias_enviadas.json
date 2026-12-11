@@ -228,181 +228,21 @@
     "https://theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796913191,
     "https://theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production": 1796913194,
     "https://bbc.com/sport/football/articles/ck79244559y1o": 1796913198,
-    "https://bbc.com/sport/football/articles/cr1ew2q0l65qo": 1796913201
+    "https://bbc.com/sport/football/articles/cr1ew2q0l65qo": 1796913201,
+    "https://bbc.com/audio/play/m00358jn": 1796954687,
+    "https://cnn.com/2026/12/09/business/video/cncpm-federal-reserve-meeting-interest-rates-kevin-warsh-trump-natalie-harp-email": 1796954690,
+    "https://cnbc.com/2026/12/10/us-trade-trump-modi-india.html": 1796954694,
+    "https://cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html": 1796954698,
+    "https://cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html": 1796954703,
+    "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions": 1796954706,
+    "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders": 1796954710,
+    "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027": 1796954714,
+    "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796954717,
+    "https://bbc.com/news/articles/cw62pd2vdv0go": 1796954721,
+    "https://bbc.com/sport/football/articles/c9m2jp2zg5y3o": 1796954725,
+    "https://bbc.com/news/articles/c68943jnvq82o": 1796954729
   },
   "titulos": [
-    {
-      "tokens": [
-        "cnn",
-        "downed",
-        "fighter",
-        "fire",
-        "friendly",
-        "hormuz",
-        "jet",
-        "likely",
-        "military",
-        "near",
-        "politics",
-        "strait",
-        "us"
-      ],
-      "ts": 1796681448
-    },
-    {
-      "tokens": [
-        "clash",
-        "face",
-        "masters",
-        "mouth",
-        "sullivan",
-        "watering",
-        "wilson"
-      ],
-      "ts": 1796681451
-    },
-    {
-      "tokens": [
-        "5",
-        "bills",
-        "college",
-        "coming",
-        "due",
-        "first",
-        "grads",
-        "here",
-        "loan",
-        "prepare",
-        "recent",
-        "steps",
-        "student"
-      ],
-      "ts": 1796681455
-    },
-    {
-      "tokens": [
-        "23",
-        "5",
-        "begin",
-        "closer",
-        "continuous",
-        "equity",
-        "ever",
-        "exchanges",
-        "market",
-        "moving",
-        "stock",
-        "trading"
-      ],
-      "ts": 1796681459
-    },
-    {
-      "tokens": [
-        "30",
-        "austen",
-        "bookstore",
-        "draw",
-        "events",
-        "her",
-        "jane",
-        "landscaping",
-        "old",
-        "readers",
-        "started",
-        "themed",
-        "thousands",
-        "trailernow",
-        "year"
-      ],
-      "ts": 1796681463
-    },
-    {
-      "tokens": [
-        "approval",
-        "bank",
-        "conditional",
-        "national",
-        "occ",
-        "payward",
-        "trust",
-        "us",
-        "wins"
-      ],
-      "ts": 1796681467
-    },
-    {
-      "tokens": [
-        "defi",
-        "frances",
-        "leave",
-        "liability",
-        "paying",
-        "platforms",
-        "proposal"
-      ],
-      "ts": 1796681471
-    },
-    {
-      "tokens": [
-        "anthropic",
-        "cryptography",
-        "faces",
-        "immediate",
-        "no",
-        "openai",
-        "say",
-        "threat",
-        "weaknesses"
-      ],
-      "ts": 1796681475
-    },
-    {
-      "tokens": [
-        "agents",
-        "ai",
-        "app",
-        "apple",
-        "build",
-        "store"
-      ],
-      "ts": 1796681479
-    },
-    {
-      "tokens": [
-        "cd",
-        "died",
-        "father",
-        "uncredited"
-      ],
-      "ts": 1796681484
-    },
-    {
-      "tokens": [
-        "league",
-        "made",
-        "premier",
-        "team",
-        "troy",
-        "week"
-      ],
-      "ts": 1796681488
-    },
-    {
-      "tokens": [
-        "drives",
-        "emotions",
-        "great",
-        "he",
-        "his",
-        "major",
-        "makes",
-        "one",
-        "overwhelm",
-        "statement",
-        "verstappen"
-      ],
-      "ts": 1796681492
-    },
     {
       "tokens": [
         "cnn",
@@ -868,6 +708,174 @@
         "norwich"
       ],
       "ts": 1796913201
+    },
+    {
+      "tokens": [
+        "afd",
+        "care",
+        "charged",
+        "iranian",
+        "mcmaster",
+        "power",
+        "social",
+        "spy",
+        "summit",
+        "takes"
+      ],
+      "ts": 1796954687
+    },
+    {
+      "tokens": [
+        "business",
+        "cnn",
+        "colleagues",
+        "consequential",
+        "didnt",
+        "email",
+        "fed",
+        "trumps",
+        "view",
+        "warsh"
+      ],
+      "ts": 1796954690
+    },
+    {
+      "tokens": [
+        "deals",
+        "india",
+        "inside",
+        "modi",
+        "newsletter",
+        "trade",
+        "trumps",
+        "turning",
+        "war"
+      ],
+      "ts": 1796954694
+    },
+    {
+      "tokens": [
+        "cramer",
+        "feds",
+        "heres",
+        "hikes",
+        "jim",
+        "pain",
+        "rate",
+        "short",
+        "term",
+        "worth"
+      ],
+      "ts": 1796954698
+    },
+    {
+      "tokens": [
+        "any",
+        "doing",
+        "favors",
+        "isn",
+        "kevin",
+        "peterson",
+        "rescue",
+        "riding",
+        "street",
+        "trump",
+        "wall",
+        "warsh"
+      ],
+      "ts": 1796954703
+    },
+    {
+      "tokens": [
+        "anthropics",
+        "attack",
+        "billions",
+        "cost",
+        "curve",
+        "elliptic",
+        "hundreds",
+        "millions"
+      ],
+      "ts": 1796954706
+    },
+    {
+      "tokens": [
+        "broadridge",
+        "employee",
+        "pilots",
+        "shareholders",
+        "stock",
+        "tokenization"
+      ],
+      "ts": 1796954710
+    },
+    {
+      "tokens": [
+        "feds",
+        "hawkish",
+        "holds",
+        "inflation",
+        "line",
+        "outlook",
+        "relief",
+        "shows",
+        "signs",
+        "warsh"
+      ],
+      "ts": 1796954714
+    },
+    {
+      "tokens": [
+        "chatgpt",
+        "conversations",
+        "interventions",
+        "involving",
+        "openai",
+        "others",
+        "risk",
+        "violence"
+      ],
+      "ts": 1796954717
+    },
+    {
+      "tokens": [
+        "1",
+        "alleged",
+        "china",
+        "cuts",
+        "fines",
+        "huang",
+        "jensen",
+        "nvidia",
+        "potential",
+        "salary",
+        "scandal",
+        "spy",
+        "warns"
+      ],
+      "ts": 1796954721
+    },
+    {
+      "tokens": [
+        "comeback",
+        "dethroned",
+        "kings",
+        "liverpool"
+      ],
+      "ts": 1796954725
+    },
+    {
+      "tokens": [
+        "calls",
+        "questioning",
+        "rubio",
+        "support",
+        "trump",
+        "ukraine",
+        "ungrateful",
+        "zelensky"
+      ],
+      "ts": 1796954729
     }
   ]
 }
