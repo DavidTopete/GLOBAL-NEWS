@@ -252,177 +252,21 @@
     "https://theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": 1797013290,
     "https://theverge.com/policy/1053752/fcc-brendan-carr-china-bans": 1797013295,
     "https://bbc.com/sport/football/articles/c6regl995y24o": 1797013299,
-    "https://cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl": 1797013303
+    "https://cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl": 1797013303,
+    "https://cnn.com/2026/12/10/politics/house-votes-trump-iran-rebuke": 1797040649,
+    "https://bbc.com/sport/boxing/articles/cw62p18q0mzjo": 1797040653,
+    "https://cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html": 1797040657,
+    "https://cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html": 1797040661,
+    "https://cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html": 1797040664,
+    "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": 1797040668,
+    "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw": 1797040672,
+    "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express": 1797040675,
+    "https://theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": 1797040679,
+    "https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": 1797040683,
+    "https://bbc.com/sport/football/articles/cxr5gjzg5jp6o": 1797040687,
+    "https://cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl": 1797040691
   },
   "titulos": [
-    {
-      "tokens": [
-        "cnn",
-        "eisenkot",
-        "end",
-        "era",
-        "gadi",
-        "israeli",
-        "netanyahu",
-        "politician"
-      ],
-      "ts": 1796763423
-    },
-    {
-      "tokens": [
-        "business",
-        "cnn",
-        "flag",
-        "huge",
-        "include",
-        "nvidia",
-        "ownership",
-        "push",
-        "red",
-        "soon",
-        "state",
-        "trumps",
-        "unprecedented"
-      ],
-      "ts": 1796763427
-    },
-    {
-      "tokens": [
-        "comes",
-        "easy",
-        "fed",
-        "harder",
-        "increase",
-        "interest",
-        "looming",
-        "next",
-        "part",
-        "rate"
-      ],
-      "ts": 1796763431
-    },
-    {
-      "tokens": [
-        "caught",
-        "deal",
-        "fail",
-        "holding",
-        "kalshi",
-        "merger",
-        "spacex",
-        "talks",
-        "tesla",
-        "tickets",
-        "traders",
-        "worthless"
-      ],
-      "ts": 1796763435
-    },
-    {
-      "tokens": [
-        "9",
-        "borrowers",
-        "dec",
-        "fed",
-        "here",
-        "interest",
-        "likely",
-        "means",
-        "raise",
-        "rates"
-      ],
-      "ts": 1796763439
-    },
-    {
-      "tokens": [
-        "asks",
-        "betting",
-        "case",
-        "court",
-        "hold",
-        "kalshi",
-        "off",
-        "sports",
-        "supreme"
-      ],
-      "ts": 1796763443
-    },
-    {
-      "tokens": [
-        "attacks",
-        "back",
-        "bitcoin",
-        "blackrock",
-        "fidelity",
-        "plan",
-        "quantum",
-        "shield"
-      ],
-      "ts": 1796763446
-    },
-    {
-      "tokens": [
-        "clear",
-        "cz",
-        "deadlines",
-        "disruption",
-        "quantum",
-        "security",
-        "short",
-        "term",
-        "urges",
-        "warns"
-      ],
-      "ts": 1796763450
-    },
-    {
-      "tokens": [
-        "came",
-        "city",
-        "council",
-        "techlash",
-        "year"
-      ],
-      "ts": 1796763453
-    },
-    {
-      "tokens": [
-        "agents",
-        "ai",
-        "connect",
-        "microsoft",
-        "nvidia",
-        "openai",
-        "team"
-      ],
-      "ts": 1796763457
-    },
-    {
-      "tokens": [
-        "cnn",
-        "first",
-        "images",
-        "invisible",
-        "nasa",
-        "releases",
-        "roman",
-        "telescopes",
-        "universe"
-      ],
-      "ts": 1796763461
-    },
-    {
-      "tokens": [
-        "coleman",
-        "led",
-        "lithuania",
-        "memories",
-        "role",
-        "shock",
-        "wales"
-      ],
-      "ts": 1796763465
-    },
     {
       "tokens": [
         "fire",
@@ -1060,6 +904,163 @@
         "visiting"
       ],
       "ts": 1797013303
+    },
+    {
+      "tokens": [
+        "house",
+        "iran",
+        "rebuke",
+        "trumps",
+        "votes",
+        "war"
+      ],
+      "ts": 1797040649
+    },
+    {
+      "tokens": [
+        "aj",
+        "boxing",
+        "era",
+        "fury",
+        "signal",
+        "superfight"
+      ],
+      "ts": 1797040653
+    },
+    {
+      "tokens": [
+        "buy",
+        "cramer",
+        "lightning",
+        "nextpower",
+        "round"
+      ],
+      "ts": 1797040657
+    },
+    {
+      "tokens": [
+        "buying",
+        "cramer",
+        "drove",
+        "explains",
+        "he",
+        "jim",
+        "off",
+        "opportunity",
+        "sees",
+        "sell",
+        "thursdays"
+      ],
+      "ts": 1797040661
+    },
+    {
+      "tokens": [
+        "before",
+        "clash",
+        "clock",
+        "cook",
+        "evidence",
+        "hearing",
+        "house",
+        "lawyer",
+        "lisa",
+        "sharing",
+        "ticks",
+        "white"
+      ],
+      "ts": 1797040664
+    },
+    {
+      "tokens": [
+        "16",
+        "5",
+        "bitcoin",
+        "day",
+        "etf",
+        "first",
+        "leveraged",
+        "sheds",
+        "trading",
+        "triple"
+      ],
+      "ts": 1797040668
+    },
+    {
+      "tokens": [
+        "bitcoin",
+        "flaw",
+        "ledger",
+        "potential",
+        "security",
+        "taproot",
+        "users",
+        "warned"
+      ],
+      "ts": 1797040672
+    },
+    {
+      "tokens": [
+        "7",
+        "already",
+        "asia",
+        "blockchains",
+        "express",
+        "hong",
+        "kongs",
+        "pqai",
+        "quantum",
+        "warning"
+      ],
+      "ts": 1797040675
+    },
+    {
+      "tokens": [
+        "figure",
+        "minimalist",
+        "phones",
+        "starting"
+      ],
+      "ts": 1797040679
+    },
+    {
+      "tokens": [
+        "ai",
+        "elizabeth",
+        "her",
+        "industry",
+        "knives",
+        "sharpening",
+        "warren"
+      ],
+      "ts": 1797040683
+    },
+    {
+      "tokens": [
+        "day",
+        "growing",
+        "nightmare",
+        "san",
+        "siro",
+        "still",
+        "sunderland",
+        "turns"
+      ],
+      "ts": 1797040687
+    },
+    {
+      "tokens": [
+        "cnn",
+        "eisenkot",
+        "gadi",
+        "heres",
+        "israels",
+        "means",
+        "minister",
+        "prime",
+        "us",
+        "world"
+      ],
+      "ts": 1797040691
     }
   ]
 }
