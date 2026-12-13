@@ -264,159 +264,21 @@
     "https://theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": 1797040679,
     "https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": 1797040683,
     "https://bbc.com/sport/football/articles/cxr5gjzg5jp6o": 1797040687,
-    "https://cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl": 1797040691
+    "https://cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl": 1797040691,
+    "https://cnn.com/2026/12/11/politics/trump-israel-eisenkot-netanyahu": 1797122325,
+    "https://cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips": 1797122329,
+    "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html": 1797122333,
+    "https://cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html": 1797122337,
+    "https://cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html": 1797122340,
+    "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule": 1797122344,
+    "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network": 1797122348,
+    "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin": 1797122351,
+    "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797122355,
+    "https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": 1797122358,
+    "https://bbc.com/sport/rugby-union/articles/cj3vg0k763veo": 1797122362,
+    "https://bbc.com/news/articles/c6y80m73jd1go": 1797122366
   },
   "titulos": [
-    {
-      "tokens": [
-        "fire",
-        "friendly",
-        "problem",
-        "rebrand",
-        "trumps"
-      ],
-      "ts": 1796859881
-    },
-    {
-      "tokens": [
-        "apologised",
-        "hokit",
-        "insults",
-        "obamas",
-        "white"
-      ],
-      "ts": 1796859885
-    },
-    {
-      "tokens": [
-        "barra",
-        "ceo",
-        "downplays",
-        "gm",
-        "immediate",
-        "leave",
-        "mary",
-        "no",
-        "plans",
-        "retirement",
-        "she"
-      ],
-      "ts": 1796859889
-    },
-    {
-      "tokens": [
-        "live",
-        "market",
-        "stock",
-        "today",
-        "updates"
-      ],
-      "ts": 1796859893
-    },
-    {
-      "tokens": [
-        "category",
-        "declining",
-        "exit",
-        "footwear",
-        "lululemon",
-        "reports",
-        "sales"
-      ],
-      "ts": 1796859897
-    },
-    {
-      "tokens": [
-        "18",
-        "bitcoin",
-        "buy",
-        "empties",
-        "first",
-        "gamestop",
-        "holdings",
-        "less",
-        "months"
-      ],
-      "ts": 1796859900
-    },
-    {
-      "tokens": [
-        "before",
-        "crypto",
-        "deals",
-        "end",
-        "exchange",
-        "eyes",
-        "funding",
-        "nexo",
-        "tightens",
-        "two",
-        "year"
-      ],
-      "ts": 1796859904
-    },
-    {
-      "tokens": [
-        "defi",
-        "ethena",
-        "labs",
-        "plans",
-        "reach",
-        "stake",
-        "tether",
-        "widen"
-      ],
-      "ts": 1796859907
-    },
-    {
-      "tokens": [
-        "anthropic",
-        "blocks",
-        "claude",
-        "crack",
-        "cybersecurity",
-        "encryption",
-        "research"
-      ],
-      "ts": 1796859911
-    },
-    {
-      "tokens": [
-        "apples",
-        "homeview",
-        "launch",
-        "next",
-        "robot",
-        "year"
-      ],
-      "ts": 1796859915
-    },
-    {
-      "tokens": [
-        "comment",
-        "despite",
-        "hamilton",
-        "hypocrite",
-        "keep",
-        "musk",
-        "speaking"
-      ],
-      "ts": 1796859919
-    },
-    {
-      "tokens": [
-        "build",
-        "cnn",
-        "crowdfunding",
-        "his",
-        "jong",
-        "kim",
-        "turns",
-        "un",
-        "warships"
-      ],
-      "ts": 1796859923
-    },
     {
       "tokens": [
         "flu",
@@ -1061,6 +923,173 @@
         "world"
       ],
       "ts": 1797040691
+    },
+    {
+      "tokens": [
+        "eisenkot",
+        "embraces",
+        "growing",
+        "netanyahu",
+        "tired",
+        "trump"
+      ],
+      "ts": 1797122325
+    },
+    {
+      "tokens": [
+        "bessent",
+        "blame",
+        "china",
+        "chips",
+        "cnn",
+        "deflect",
+        "finger",
+        "going",
+        "lutnick",
+        "pointing",
+        "politics",
+        "tries"
+      ],
+      "ts": 1797122329
+    },
+    {
+      "tokens": [
+        "crisis",
+        "deepens",
+        "draws",
+        "huang",
+        "increased",
+        "nvidia",
+        "return",
+        "role",
+        "scrutiny",
+        "trumps"
+      ],
+      "ts": 1797122333
+    },
+    {
+      "tokens": [
+        "armageddon",
+        "buying",
+        "calls",
+        "friday",
+        "otherwise",
+        "quiet",
+        "someone",
+        "stocks",
+        "vix"
+      ],
+      "ts": 1797122337
+    },
+    {
+      "tokens": [
+        "against",
+        "blockade",
+        "escalation",
+        "iran",
+        "naval",
+        "oil",
+        "revenue",
+        "runs",
+        "tehran",
+        "trigger"
+      ],
+      "ts": 1797122340
+    },
+    {
+      "tokens": [
+        "block",
+        "cftcs",
+        "framework",
+        "lawmaker",
+        "market",
+        "moves",
+        "prediction",
+        "us"
+      ],
+      "ts": 1797122344
+    },
+    {
+      "tokens": [
+        "acquisition",
+        "aurex",
+        "brazil",
+        "expands",
+        "mesh",
+        "network",
+        "payment",
+        "pix",
+        "tapping"
+      ],
+      "ts": 1797122348
+    },
+    {
+      "tokens": [
+        "affected",
+        "apps",
+        "finds",
+        "key",
+        "ledger",
+        "private",
+        "seven",
+        "vulnerability"
+      ],
+      "ts": 1797122351
+    },
+    {
+      "tokens": [
+        "c2pa",
+        "checking",
+        "detector",
+        "googles",
+        "metadata",
+        "now",
+        "synthid"
+      ],
+      "ts": 1797122355
+    },
+    {
+      "tokens": [
+        "ai",
+        "budget",
+        "charm",
+        "fan",
+        "films",
+        "human",
+        "low",
+        "none",
+        "predecessors",
+        "their"
+      ],
+      "ts": 1797122358
+    },
+    {
+      "tokens": [
+        "champions",
+        "cup",
+        "glasgow",
+        "hat",
+        "helps",
+        "hiddleston",
+        "pau",
+        "trick",
+        "win"
+      ],
+      "ts": 1797122362
+    },
+    {
+      "tokens": [
+        "backed",
+        "ceasefires",
+        "christmas",
+        "russia",
+        "signal",
+        "support",
+        "trump",
+        "ukraine",
+        "year"
+      ],
+      "ts": 1797122366
     }
   ]
 }
