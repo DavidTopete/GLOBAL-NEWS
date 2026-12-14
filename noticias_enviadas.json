@@ -288,7 +288,19 @@
     "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": 1797187700,
     "https://theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart": 1797187704,
     "https://cnn.com/2026/12/12/europe/serbia-explosives-factory-intl": 1797187708,
-    "https://bloomberg.com/news/articles/2026-12-12/china-warns-us-automakers-including-gm-over-proposed-car-ban": 1797187712
+    "https://bloomberg.com/news/articles/2026-12-12/china-warns-us-automakers-including-gm-over-proposed-car-ban": 1797187712,
+    "https://cnn.com/2026/12/11/politics/government-shutdown-senate-vote": 1797207188,
+    "https://cnn.com/2026/12/12/politics/jd-vance-2028-race": 1797207192,
+    "https://bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws": 1797207196,
+    "https://cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html": 1797207199,
+    "https://cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html": 1797207203,
+    "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions": 1797207206,
+    "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves": 1797207210,
+    "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits": 1797207213,
+    "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797207217,
+    "https://bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready": 1797207221,
+    "https://bbc.com/news/articles/crwy4kgk9q32o": 1797207224,
+    "https://bbc.com/sport/football/articles/cmx27lw43lx5o": 1797207228
   },
   "titulos": [
     {
@@ -1142,6 +1154,169 @@
         "warns"
       ],
       "ts": 1797187712
+    },
+    {
+      "tokens": [
+        "ahead",
+        "avert",
+        "cnn",
+        "deadline",
+        "government",
+        "midnight",
+        "politics",
+        "senate",
+        "shutdown",
+        "votes"
+      ],
+      "ts": 1797207188
+    },
+    {
+      "tokens": [
+        "2028",
+        "ahead",
+        "effort",
+        "gop",
+        "overboard",
+        "toss",
+        "vance"
+      ],
+      "ts": 1797207192
+    },
+    {
+      "tokens": [
+        "cracks",
+        "fed",
+        "great",
+        "machine",
+        "money",
+        "screws",
+        "streets",
+        "turns",
+        "wall"
+      ],
+      "ts": 1797207196
+    },
+    {
+      "tokens": [
+        "activists",
+        "berkshire",
+        "buffett",
+        "death",
+        "hathaway",
+        "leave",
+        "reports",
+        "vulnerable",
+        "wsj"
+      ],
+      "ts": 1797207199
+    },
+    {
+      "tokens": [
+        "all",
+        "approval",
+        "cnbc",
+        "hit",
+        "inflation",
+        "just",
+        "low",
+        "rating",
+        "shows",
+        "survey",
+        "time",
+        "trump"
+      ],
+      "ts": 1797207203
+    },
+    {
+      "tokens": [
+        "acquisitions",
+        "bitcoin",
+        "change",
+        "etf",
+        "goldman",
+        "income",
+        "playbook",
+        "sachs",
+        "scraps"
+      ],
+      "ts": 1797207206
+    },
+    {
+      "tokens": [
+        "117",
+        "contracts",
+        "crypto",
+        "event",
+        "halves",
+        "increase",
+        "nearly",
+        "robinhood",
+        "trading",
+        "volume"
+      ],
+      "ts": 1797207210
+    },
+    {
+      "tokens": [
+        "addresses",
+        "adds",
+        "deposits",
+        "freezes",
+        "post",
+        "quantum",
+        "sapling",
+        "testnet",
+        "zcash"
+      ],
+      "ts": 1797207213
+    },
+    {
+      "tokens": [
+        "ai",
+        "cyberattacks",
+        "derailed",
+        "games",
+        "researchers",
+        "video"
+      ],
+      "ts": 1797207217
+    },
+    {
+      "tokens": [
+        "ai",
+        "coming",
+        "get",
+        "hackpocalypse",
+        "here",
+        "ready",
+        "you"
+      ],
+      "ts": 1797207221
+    },
+    {
+      "tokens": [
+        "500",
+        "applies",
+        "china",
+        "jobs",
+        "lands",
+        "none",
+        "student",
+        "top",
+        "unemployment"
+      ],
+      "ts": 1797207224
+    },
+    {
+      "tokens": [
+        "back",
+        "doldrums",
+        "energy",
+        "rise",
+        "robins",
+        "stoke"
+      ],
+      "ts": 1797207228
     }
   ]
 }
