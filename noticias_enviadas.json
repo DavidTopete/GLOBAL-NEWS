@@ -300,506 +300,21 @@
     "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797207217,
     "https://bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready": 1797207221,
     "https://bbc.com/news/articles/crwy4kgk9q32o": 1797207224,
-    "https://bbc.com/sport/football/articles/cmx27lw43lx5o": 1797207228
+    "https://bbc.com/sport/football/articles/cmx27lw43lx5o": 1797207228,
+    "https://bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar": 1797313497,
+    "https://bbc.com/news/articles/cqn7046m1k77o": 1797313500,
+    "https://cnbc.com/2026/12/14/dollar-federal-reserve-euro-price-today.html": 1797313504,
+    "https://bloomberg.com/news/articles/2026-12-14/astrazeneca-nears-10-5-billion-deal-for-rhythm-wsj-reports": 1797313508,
+    "https://bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages": 1797313511,
+    "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": 1797313515,
+    "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": 1797313520,
+    "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": 1797313523,
+    "https://bbc.com/news/articles/cr0qjxl5dkwdo": 1797313527,
+    "https://bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets": 1797313530,
+    "https://cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk": 1797313534,
+    "https://bbc.com/news/live/cq0l3r6kw1kwt": 1797313538
   },
   "titulos": [
-    {
-      "tokens": [
-        "afd",
-        "care",
-        "charged",
-        "iranian",
-        "mcmaster",
-        "power",
-        "social",
-        "spy",
-        "summit",
-        "takes"
-      ],
-      "ts": 1796954687
-    },
-    {
-      "tokens": [
-        "business",
-        "cnn",
-        "colleagues",
-        "consequential",
-        "didnt",
-        "email",
-        "fed",
-        "trumps",
-        "view",
-        "warsh"
-      ],
-      "ts": 1796954690
-    },
-    {
-      "tokens": [
-        "deals",
-        "india",
-        "inside",
-        "modi",
-        "newsletter",
-        "trade",
-        "trumps",
-        "turning",
-        "war"
-      ],
-      "ts": 1796954694
-    },
-    {
-      "tokens": [
-        "cramer",
-        "feds",
-        "heres",
-        "hikes",
-        "jim",
-        "pain",
-        "rate",
-        "short",
-        "term",
-        "worth"
-      ],
-      "ts": 1796954698
-    },
-    {
-      "tokens": [
-        "any",
-        "doing",
-        "favors",
-        "isn",
-        "kevin",
-        "peterson",
-        "rescue",
-        "riding",
-        "street",
-        "trump",
-        "wall",
-        "warsh"
-      ],
-      "ts": 1796954703
-    },
-    {
-      "tokens": [
-        "anthropics",
-        "attack",
-        "billions",
-        "cost",
-        "curve",
-        "elliptic",
-        "hundreds",
-        "millions"
-      ],
-      "ts": 1796954706
-    },
-    {
-      "tokens": [
-        "broadridge",
-        "employee",
-        "pilots",
-        "shareholders",
-        "stock",
-        "tokenization"
-      ],
-      "ts": 1796954710
-    },
-    {
-      "tokens": [
-        "feds",
-        "hawkish",
-        "holds",
-        "inflation",
-        "line",
-        "outlook",
-        "relief",
-        "shows",
-        "signs",
-        "warsh"
-      ],
-      "ts": 1796954714
-    },
-    {
-      "tokens": [
-        "chatgpt",
-        "conversations",
-        "interventions",
-        "involving",
-        "openai",
-        "others",
-        "risk",
-        "violence"
-      ],
-      "ts": 1796954717
-    },
-    {
-      "tokens": [
-        "1",
-        "alleged",
-        "china",
-        "cuts",
-        "fines",
-        "huang",
-        "jensen",
-        "nvidia",
-        "potential",
-        "salary",
-        "scandal",
-        "spy",
-        "warns"
-      ],
-      "ts": 1796954721
-    },
-    {
-      "tokens": [
-        "comeback",
-        "dethroned",
-        "kings",
-        "liverpool"
-      ],
-      "ts": 1796954725
-    },
-    {
-      "tokens": [
-        "calls",
-        "questioning",
-        "rubio",
-        "support",
-        "trump",
-        "ukraine",
-        "ungrateful",
-        "zelensky"
-      ],
-      "ts": 1796954729
-    },
-    {
-      "tokens": [
-        "business",
-        "cnn",
-        "consumer",
-        "fell",
-        "first",
-        "five",
-        "gas",
-        "months",
-        "november",
-        "prices",
-        "time",
-        "tumbled"
-      ],
-      "ts": 1797013257
-    },
-    {
-      "tokens": [
-        "annual",
-        "cnn",
-        "conference",
-        "end",
-        "epic",
-        "melania",
-        "nukes",
-        "putin",
-        "talks",
-        "trump",
-        "ukraine",
-        "year"
-      ],
-      "ts": 1797013262
-    },
-    {
-      "tokens": [
-        "ai",
-        "buildout",
-        "four",
-        "next",
-        "play",
-        "power",
-        "related",
-        "stage",
-        "stocks",
-        "sullivan"
-      ],
-      "ts": 1797013266
-    },
-    {
-      "tokens": [
-        "2026",
-        "breakdown",
-        "chart",
-        "here",
-        "inflation",
-        "november",
-        "one"
-      ],
-      "ts": 1797013270
-    },
-    {
-      "tokens": [
-        "55",
-        "face",
-        "inside",
-        "mamdanis",
-        "nearly",
-        "plan",
-        "rate",
-        "tax",
-        "under",
-        "wealth",
-        "wealthy",
-        "yorkers"
-      ],
-      "ts": 1797013274
-    },
-    {
-      "tokens": [
-        "2027",
-        "nasdaq",
-        "plans",
-        "push",
-        "steps",
-        "stock",
-        "tokenization",
-        "trading",
-        "venue"
-      ],
-      "ts": 1797013277
-    },
-    {
-      "tokens": [
-        "3",
-        "7",
-        "battered",
-        "crypto",
-        "holds",
-        "inflation",
-        "little",
-        "markets",
-        "offers",
-        "relief",
-        "us"
-      ],
-      "ts": 1797013283
-    },
-    {
-      "tokens": [
-        "47k",
-        "bitcoin",
-        "data",
-        "fed",
-        "inflation",
-        "markets",
-        "outlook",
-        "sinks",
-        "us",
-        "weigh"
-      ],
-      "ts": 1797013286
-    },
-    {
-      "tokens": [
-        "cryptography",
-        "normies"
-      ],
-      "ts": 1797013290
-    },
-    {
-      "tokens": [
-        "bans",
-        "brendan",
-        "carr",
-        "chair",
-        "china",
-        "coming",
-        "fcc",
-        "indicates",
-        "tech"
-      ],
-      "ts": 1797013295
-    },
-    {
-      "tokens": [
-        "cup",
-        "discover",
-        "fate",
-        "off",
-        "play",
-        "sides",
-        "six",
-        "women",
-        "world"
-      ],
-      "ts": 1797013299
-    },
-    {
-      "tokens": [
-        "banned",
-        "citizens",
-        "cnn",
-        "country",
-        "entire",
-        "first",
-        "time",
-        "uk",
-        "visiting"
-      ],
-      "ts": 1797013303
-    },
-    {
-      "tokens": [
-        "house",
-        "iran",
-        "rebuke",
-        "trumps",
-        "votes",
-        "war"
-      ],
-      "ts": 1797040649
-    },
-    {
-      "tokens": [
-        "aj",
-        "boxing",
-        "era",
-        "fury",
-        "signal",
-        "superfight"
-      ],
-      "ts": 1797040653
-    },
-    {
-      "tokens": [
-        "buy",
-        "cramer",
-        "lightning",
-        "nextpower",
-        "round"
-      ],
-      "ts": 1797040657
-    },
-    {
-      "tokens": [
-        "buying",
-        "cramer",
-        "drove",
-        "explains",
-        "he",
-        "jim",
-        "off",
-        "opportunity",
-        "sees",
-        "sell",
-        "thursdays"
-      ],
-      "ts": 1797040661
-    },
-    {
-      "tokens": [
-        "before",
-        "clash",
-        "clock",
-        "cook",
-        "evidence",
-        "hearing",
-        "house",
-        "lawyer",
-        "lisa",
-        "sharing",
-        "ticks",
-        "white"
-      ],
-      "ts": 1797040664
-    },
-    {
-      "tokens": [
-        "16",
-        "5",
-        "bitcoin",
-        "day",
-        "etf",
-        "first",
-        "leveraged",
-        "sheds",
-        "trading",
-        "triple"
-      ],
-      "ts": 1797040668
-    },
-    {
-      "tokens": [
-        "bitcoin",
-        "flaw",
-        "ledger",
-        "potential",
-        "security",
-        "taproot",
-        "users",
-        "warned"
-      ],
-      "ts": 1797040672
-    },
-    {
-      "tokens": [
-        "7",
-        "already",
-        "asia",
-        "blockchains",
-        "express",
-        "hong",
-        "kongs",
-        "pqai",
-        "quantum",
-        "warning"
-      ],
-      "ts": 1797040675
-    },
-    {
-      "tokens": [
-        "figure",
-        "minimalist",
-        "phones",
-        "starting"
-      ],
-      "ts": 1797040679
-    },
-    {
-      "tokens": [
-        "ai",
-        "elizabeth",
-        "her",
-        "industry",
-        "knives",
-        "sharpening",
-        "warren"
-      ],
-      "ts": 1797040683
-    },
-    {
-      "tokens": [
-        "day",
-        "growing",
-        "nightmare",
-        "san",
-        "siro",
-        "still",
-        "sunderland",
-        "turns"
-      ],
-      "ts": 1797040687
-    },
-    {
-      "tokens": [
-        "cnn",
-        "eisenkot",
-        "gadi",
-        "heres",
-        "israels",
-        "means",
-        "minister",
-        "prime",
-        "us",
-        "world"
-      ],
-      "ts": 1797040691
-    },
     {
       "tokens": [
         "eisenkot",
@@ -1317,6 +832,166 @@
         "stoke"
       ],
       "ts": 1797207228
+    },
+    {
+      "tokens": [
+        "america",
+        "changed",
+        "dollar",
+        "fears",
+        "rally",
+        "sell"
+      ],
+      "ts": 1797313497
+    },
+    {
+      "tokens": [
+        "eisenkot",
+        "florida",
+        "gadi",
+        "host",
+        "israeli",
+        "next",
+        "pm",
+        "trump",
+        "week"
+      ],
+      "ts": 1797313500
+    },
+    {
+      "tokens": [
+        "await",
+        "bank",
+        "central",
+        "decisions",
+        "dollar",
+        "edges",
+        "higher",
+        "key",
+        "slew",
+        "traders"
+      ],
+      "ts": 1797313504
+    },
+    {
+      "tokens": [
+        "10",
+        "5",
+        "astrazeneca",
+        "billion",
+        "deal",
+        "nears",
+        "report",
+        "rhythm"
+      ],
+      "ts": 1797313508
+    },
+    {
+      "tokens": [
+        "atomic",
+        "cyberattacks",
+        "origin",
+        "outages",
+        "tracking",
+        "uk"
+      ],
+      "ts": 1797313511
+    },
+    {
+      "tokens": [
+        "30b",
+        "addresses",
+        "bitcoin",
+        "holders",
+        "moved",
+        "quantum",
+        "vulnerable",
+        "week"
+      ],
+      "ts": 1797313515
+    },
+    {
+      "tokens": [
+        "3",
+        "9",
+        "bitcoin",
+        "gain",
+        "losing",
+        "nearly",
+        "snaps",
+        "streak",
+        "week"
+      ],
+      "ts": 1797313520
+    },
+    {
+      "tokens": [
+        "521",
+        "back",
+        "bitcoin",
+        "devs",
+        "digest",
+        "fork",
+        "hodlers",
+        "og",
+        "selling",
+        "urgent",
+        "vitalik"
+      ],
+      "ts": 1797313523
+    },
+    {
+      "tokens": [
+        "ai",
+        "anthropic",
+        "boss",
+        "don",
+        "know",
+        "models",
+        "we",
+        "work"
+      ],
+      "ts": 1797313527
+    },
+    {
+      "tokens": [
+        "assets",
+        "azim",
+        "bets",
+        "diversify",
+        "family",
+        "infrastructure",
+        "office",
+        "portfolio",
+        "premjis"
+      ],
+      "ts": 1797313530
+    },
+    {
+      "tokens": [
+        "china",
+        "conditions",
+        "dozens",
+        "earthquake",
+        "freezing",
+        "killed",
+        "scores",
+        "trapped"
+      ],
+      "ts": 1797313534
+    },
+    {
+      "tokens": [
+        "39",
+        "aid",
+        "china",
+        "earthquake",
+        "kills",
+        "rescuers",
+        "rush",
+        "survivors"
+      ],
+      "ts": 1797313538
     }
   ]
 }
