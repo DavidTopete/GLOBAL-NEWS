@@ -312,7 +312,19 @@
     "https://bbc.com/news/articles/cr0qjxl5dkwdo": 1797313527,
     "https://bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets": 1797313530,
     "https://cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk": 1797313534,
-    "https://bbc.com/news/live/cq0l3r6kw1kwt": 1797313538
+    "https://bbc.com/news/live/cq0l3r6kw1kwt": 1797313538,
+    "https://cnn.com/2026/12/14/politics/democrats-veto-proof-congress": 1797377243,
+    "https://cnn.com/2026/12/14/us/california-supreme-court-death-row-commutation": 1797377247,
+    "https://cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html": 1797377252,
+    "https://cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html": 1797377256,
+    "https://cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html": 1797377261,
+    "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts": 1797377264,
+    "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules": 1797377269,
+    "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network": 1797377273,
+    "https://theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas": 1797377277,
+    "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": 1797377281,
+    "https://bbc.com/news/articles/cwe9kepe14mdo": 1797377285,
+    "https://bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance": 1797377288
   },
   "titulos": [
     {
@@ -992,6 +1004,181 @@
         "survivors"
       ],
       "ts": 1797313538
+    },
+    {
+      "tokens": [
+        "board",
+        "democrats",
+        "get",
+        "majority",
+        "proof",
+        "republicans",
+        "try",
+        "veto",
+        "where"
+      ],
+      "ts": 1797377243
+    },
+    {
+      "tokens": [
+        "californias",
+        "cnn",
+        "commute",
+        "court",
+        "death",
+        "governors",
+        "hundreds",
+        "lawyers",
+        "move",
+        "presses",
+        "sentences",
+        "supreme"
+      ],
+      "ts": 1797377247
+    },
+    {
+      "tokens": [
+        "401",
+        "employer",
+        "financial",
+        "here",
+        "planners",
+        "say",
+        "should",
+        "skip",
+        "you",
+        "your"
+      ],
+      "ts": 1797377252
+    },
+    {
+      "tokens": [
+        "ai",
+        "check",
+        "giant",
+        "if",
+        "industrial",
+        "khouw",
+        "mike",
+        "portfolio",
+        "sleepy",
+        "volatility",
+        "wrecking",
+        "your"
+      ],
+      "ts": 1797377256
+    },
+    {
+      "tokens": [
+        "big",
+        "earnings",
+        "here",
+        "moves",
+        "options",
+        "oracle",
+        "see",
+        "traders",
+        "trades"
+      ],
+      "ts": 1797377261
+    },
+    {
+      "tokens": [
+        "ban",
+        "contracts",
+        "court",
+        "kalshi",
+        "massachusetts",
+        "sports",
+        "top",
+        "upholds"
+      ],
+      "ts": 1797377264
+    },
+    {
+      "tokens": [
+        "federal",
+        "kicks",
+        "licensing",
+        "off",
+        "regulator",
+        "rules",
+        "stablecoin",
+        "under",
+        "us"
+      ],
+      "ts": 1797377269
+    },
+    {
+      "tokens": [
+        "3m",
+        "akira",
+        "disrupts",
+        "following",
+        "network",
+        "ransomware",
+        "seizure",
+        "us",
+        "usdt"
+      ],
+      "ts": 1797377273
+    },
+    {
+      "tokens": [
+        "daily",
+        "driverless",
+        "freight",
+        "kodiak",
+        "launches",
+        "runs",
+        "texas"
+      ],
+      "ts": 1797377277
+    },
+    {
+      "tokens": [
+        "can",
+        "chatgpt",
+        "claims",
+        "computer",
+        "faster",
+        "openai",
+        "skydive",
+        "use",
+        "you",
+        "your"
+      ],
+      "ts": 1797377281
+    },
+    {
+      "tokens": [
+        "burnham",
+        "end",
+        "g20",
+        "him",
+        "invasion",
+        "killing",
+        "now",
+        "putin",
+        "tells",
+        "ukraine",
+        "urges",
+        "war"
+      ],
+      "ts": 1797377285
+    },
+    {
+      "tokens": [
+        "begins",
+        "concedes",
+        "diplomacy",
+        "eu",
+        "g20",
+        "imbalances",
+        "trade",
+        "xi"
+      ],
+      "ts": 1797377288
     }
   ]
 }
