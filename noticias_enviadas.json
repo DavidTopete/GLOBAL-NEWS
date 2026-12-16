@@ -336,197 +336,21 @@
     "https://bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise": 1797393561,
     "https://theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797393565,
     "https://cnn.com/2026/12/14/middleeast/syria-arrests-isis-figure-pilot-burned-alive-latam-intl": 1797393569,
-    "https://bbc.com/news/articles/ckq6e3jy6gv5o": 1797393572
+    "https://bbc.com/news/articles/ckq6e3jy6gv5o": 1797393572,
+    "https://bbc.com/news/articles/cmwy943w1dryo": 1797448253,
+    "https://cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine": 1797448257,
+    "https://cnbc.com/2026/12/15/oracle-stock-earnings.html": 1797448260,
+    "https://cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html": 1797448264,
+    "https://cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html": 1797448268,
+    "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys": 1797448271,
+    "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin": 1797448275,
+    "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push": 1797448278,
+    "https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797448282,
+    "https://theverge.com/games/1056824/meta-muse-windows-app": 1797448285,
+    "https://bbc.com/news/articles/cm4gn138dl9wo": 1797448289,
+    "https://bbc.com/sport/football/articles/cjr4gy66nn0eo": 1797448293
   },
   "titulos": [
-    {
-      "tokens": [
-        "america",
-        "base",
-        "cnn",
-        "his",
-        "lost",
-        "politics",
-        "rural",
-        "then",
-        "trump",
-        "won"
-      ],
-      "ts": 1797187670
-    },
-    {
-      "tokens": [
-        "cnn",
-        "delivering",
-        "efforts",
-        "gops",
-        "house",
-        "louisiana",
-        "politics",
-        "projects",
-        "rare",
-        "redistricting",
-        "republicans",
-        "seats",
-        "two",
-        "victory",
-        "win"
-      ],
-      "ts": 1797187674
-    },
-    {
-      "tokens": [
-        "bull",
-        "climb",
-        "concerns",
-        "crawl",
-        "delivers",
-        "desk",
-        "growth",
-        "henderson",
-        "investors",
-        "janus",
-        "market",
-        "scare",
-        "situation",
-        "under",
-        "warning",
-        "your"
-      ],
-      "ts": 1797187678
-    },
-    {
-      "tokens": [
-        "empty",
-        "etfs",
-        "fighting",
-        "fixed",
-        "glass",
-        "half",
-        "income",
-        "key",
-        "market",
-        "pimco",
-        "sees",
-        "tool",
-        "volatility"
-      ],
-      "ts": 1797187682
-    },
-    {
-      "tokens": [
-        "401",
-        "able",
-        "all",
-        "been",
-        "customer",
-        "days",
-        "havent",
-        "helping",
-        "late",
-        "macdonald",
-        "make",
-        "me",
-        "my",
-        "norm",
-        "principal",
-        "see",
-        "sense"
-      ],
-      "ts": 1797187686
-    },
-    {
-      "tokens": [
-        "ai",
-        "armstrong",
-        "become",
-        "chief",
-        "coinbase",
-        "crypto",
-        "currency",
-        "preferred"
-      ],
-      "ts": 1797187689
-    },
-    {
-      "tokens": [
-        "000",
-        "30",
-        "bitcoins",
-        "drop",
-        "low",
-        "price",
-        "range",
-        "report",
-        "scaramucci"
-      ],
-      "ts": 1797187693
-    },
-    {
-      "tokens": [
-        "45k",
-        "bitcoin",
-        "eyes",
-        "oil",
-        "rebound",
-        "stocks",
-        "tech",
-        "tumbles"
-      ],
-      "ts": 1797187697
-    },
-    {
-      "tokens": [
-        "big",
-        "missing",
-        "numbers",
-        "openais",
-        "picture",
-        "power",
-        "water"
-      ],
-      "ts": 1797187700
-    },
-    {
-      "tokens": [
-        "apart",
-        "fell",
-        "merger",
-        "spacex",
-        "tesla"
-      ],
-      "ts": 1797187704
-    },
-    {
-      "tokens": [
-        "atomic",
-        "blasts",
-        "bomb",
-        "destroyed",
-        "explosives",
-        "factory",
-        "hit",
-        "if",
-        "know",
-        "serbian",
-        "we"
-      ],
-      "ts": 1797187708
-    },
-    {
-      "tokens": [
-        "automakers",
-        "ban",
-        "car",
-        "china",
-        "gm",
-        "including",
-        "proposed",
-        "us",
-        "warns"
-      ],
-      "ts": 1797187712
-    },
     {
       "tokens": [
         "ahead",
@@ -1191,6 +1015,166 @@
         "year"
       ],
       "ts": 1797393572
+    },
+    {
+      "tokens": [
+        "10",
+        "ambassador",
+        "inquiry",
+        "launches",
+        "leak",
+        "memo",
+        "no",
+        "trump",
+        "uk"
+      ],
+      "ts": 1797448253
+    },
+    {
+      "tokens": [
+        "illegally",
+        "invaded",
+        "kushner",
+        "russia",
+        "say",
+        "ukraine",
+        "whether",
+        "witkoff",
+        "wont"
+      ],
+      "ts": 1797448257
+    },
+    {
+      "tokens": [
+        "10",
+        "analysts",
+        "applaud",
+        "earnings",
+        "momentum",
+        "oracle",
+        "pops"
+      ],
+      "ts": 1797448260
+    },
+    {
+      "tokens": [
+        "ai",
+        "cites",
+        "fed",
+        "hikes",
+        "impact",
+        "points",
+        "president",
+        "rate",
+        "williams",
+        "york"
+      ],
+      "ts": 1797448264
+    },
+    {
+      "tokens": [
+        "economist",
+        "furman",
+        "harvard",
+        "jason",
+        "obama",
+        "portfolio",
+        "prof",
+        "save",
+        "taxes",
+        "top",
+        "tweaking",
+        "vanguard"
+      ],
+      "ts": 1797448268
+    },
+    {
+      "tokens": [
+        "circle",
+        "push",
+        "rules",
+        "sofi",
+        "stablecoin",
+        "toward",
+        "treasurys",
+        "us"
+      ],
+      "ts": 1797448271
+    },
+    {
+      "tokens": [
+        "44k",
+        "bitcoin",
+        "expected",
+        "fall",
+        "less",
+        "prices",
+        "producer",
+        "slides",
+        "us"
+      ],
+      "ts": 1797448275
+    },
+    {
+      "tokens": [
+        "blockchain",
+        "cloud",
+        "down",
+        "google",
+        "institutional",
+        "node",
+        "push",
+        "services",
+        "shuts"
+      ],
+      "ts": 1797448278
+    },
+    {
+      "tokens": [
+        "ai",
+        "better",
+        "getting",
+        "hiding",
+        "smarter"
+      ],
+      "ts": 1797448282
+    },
+    {
+      "tokens": [
+        "ai",
+        "app",
+        "muse",
+        "now",
+        "windows"
+      ],
+      "ts": 1797448285
+    },
+    {
+      "tokens": [
+        "000",
+        "3",
+        "begin",
+        "freed",
+        "largest",
+        "prisoner",
+        "russia",
+        "set",
+        "swap",
+        "ukraine",
+        "war"
+      ],
+      "ts": 1797448289
+    },
+    {
+      "tokens": [
+        "appeal",
+        "beginning",
+        "city",
+        "end",
+        "just",
+        "man"
+      ],
+      "ts": 1797448293
     }
   ]
 }
