@@ -324,176 +324,21 @@
     "https://theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas": 1797377277,
     "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": 1797377281,
     "https://bbc.com/news/articles/cwe9kepe14mdo": 1797377285,
-    "https://bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance": 1797377288
+    "https://bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance": 1797377288,
+    "https://cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral": 1797393514,
+    "https://bbc.com/news/articles/c893rvrl5n29o": 1797393518,
+    "https://bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns": 1797393522,
+    "https://cnbc.com/2026/12/14/cramers-lightning-round-skydance-is-not-right-for-me-right-now.html": 1797393542,
+    "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html": 1797393546,
+    "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities": 1797393550,
+    "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down": 1797393554,
+    "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains": 1797393557,
+    "https://bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise": 1797393561,
+    "https://theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797393565,
+    "https://cnn.com/2026/12/14/middleeast/syria-arrests-isis-figure-pilot-burned-alive-latam-intl": 1797393569,
+    "https://bbc.com/news/articles/ckq6e3jy6gv5o": 1797393572
   },
   "titulos": [
-    {
-      "tokens": [
-        "eisenkot",
-        "embraces",
-        "growing",
-        "netanyahu",
-        "tired",
-        "trump"
-      ],
-      "ts": 1797122325
-    },
-    {
-      "tokens": [
-        "bessent",
-        "blame",
-        "china",
-        "chips",
-        "cnn",
-        "deflect",
-        "finger",
-        "going",
-        "lutnick",
-        "pointing",
-        "politics",
-        "tries"
-      ],
-      "ts": 1797122329
-    },
-    {
-      "tokens": [
-        "crisis",
-        "deepens",
-        "draws",
-        "huang",
-        "increased",
-        "nvidia",
-        "return",
-        "role",
-        "scrutiny",
-        "trumps"
-      ],
-      "ts": 1797122333
-    },
-    {
-      "tokens": [
-        "armageddon",
-        "buying",
-        "calls",
-        "friday",
-        "otherwise",
-        "quiet",
-        "someone",
-        "stocks",
-        "vix"
-      ],
-      "ts": 1797122337
-    },
-    {
-      "tokens": [
-        "against",
-        "blockade",
-        "escalation",
-        "iran",
-        "naval",
-        "oil",
-        "revenue",
-        "runs",
-        "tehran",
-        "trigger"
-      ],
-      "ts": 1797122340
-    },
-    {
-      "tokens": [
-        "block",
-        "cftcs",
-        "framework",
-        "lawmaker",
-        "market",
-        "moves",
-        "prediction",
-        "us"
-      ],
-      "ts": 1797122344
-    },
-    {
-      "tokens": [
-        "acquisition",
-        "aurex",
-        "brazil",
-        "expands",
-        "mesh",
-        "network",
-        "payment",
-        "pix",
-        "tapping"
-      ],
-      "ts": 1797122348
-    },
-    {
-      "tokens": [
-        "affected",
-        "apps",
-        "finds",
-        "key",
-        "ledger",
-        "private",
-        "seven",
-        "vulnerability"
-      ],
-      "ts": 1797122351
-    },
-    {
-      "tokens": [
-        "c2pa",
-        "checking",
-        "detector",
-        "googles",
-        "metadata",
-        "now",
-        "synthid"
-      ],
-      "ts": 1797122355
-    },
-    {
-      "tokens": [
-        "ai",
-        "budget",
-        "charm",
-        "fan",
-        "films",
-        "human",
-        "low",
-        "none",
-        "predecessors",
-        "their"
-      ],
-      "ts": 1797122358
-    },
-    {
-      "tokens": [
-        "champions",
-        "cup",
-        "glasgow",
-        "hat",
-        "helps",
-        "hiddleston",
-        "pau",
-        "trick",
-        "win"
-      ],
-      "ts": 1797122362
-    },
-    {
-      "tokens": [
-        "backed",
-        "ceasefires",
-        "christmas",
-        "russia",
-        "signal",
-        "support",
-        "trump",
-        "ukraine",
-        "year"
-      ],
-      "ts": 1797122366
-    },
     {
       "tokens": [
         "america",
@@ -1179,6 +1024,173 @@
         "xi"
       ],
       "ts": 1797377288
+    },
+    {
+      "tokens": [
+        "cnn",
+        "defend",
+        "g20",
+        "invasion",
+        "invitation",
+        "live",
+        "putin",
+        "summit",
+        "trumps",
+        "ukraine",
+        "uses",
+        "world"
+      ],
+      "ts": 1797393514
+    },
+    {
+      "tokens": [
+        "against",
+        "case",
+        "classified",
+        "comey",
+        "ex",
+        "fbi",
+        "head",
+        "james",
+        "judge",
+        "leak",
+        "tosses"
+      ],
+      "ts": 1797393518
+    },
+    {
+      "tokens": [
+        "bitcoin",
+        "compound",
+        "concerns",
+        "headwinds",
+        "macro",
+        "security",
+        "weakens"
+      ],
+      "ts": 1797393522
+    },
+    {
+      "tokens": [
+        "cramer",
+        "lightning",
+        "me",
+        "now",
+        "right",
+        "round",
+        "skydance"
+      ],
+      "ts": 1797393542
+    },
+    {
+      "tokens": [
+        "live",
+        "market",
+        "stock",
+        "today",
+        "updates"
+      ],
+      "ts": 1797393546
+    },
+    {
+      "tokens": [
+        "breach",
+        "discloses",
+        "etherscan",
+        "linked",
+        "microsoft",
+        "server",
+        "vulnerabilities"
+      ],
+      "ts": 1797393550
+    },
+    {
+      "tokens": [
+        "150m",
+        "apart",
+        "down",
+        "drifts",
+        "exchange",
+        "falls",
+        "plan",
+        "recovery",
+        "shuts",
+        "successor"
+      ],
+      "ts": 1797393554
+    },
+    {
+      "tokens": [
+        "47k",
+        "ahead",
+        "below",
+        "bitcoin",
+        "rise",
+        "slips",
+        "stocks",
+        "talks",
+        "trump",
+        "us",
+        "xi"
+      ],
+      "ts": 1797393557
+    },
+    {
+      "tokens": [
+        "20",
+        "bank",
+        "budget",
+        "cybersecurity",
+        "double",
+        "kotak",
+        "share",
+        "spending",
+        "technology"
+      ],
+      "ts": 1797393561
+    },
+    {
+      "tokens": [
+        "27",
+        "3",
+        "ai",
+        "apples",
+        "expands",
+        "ios",
+        "siri",
+        "update"
+      ],
+      "ts": 1797393565
+    },
+    {
+      "tokens": [
+        "alive",
+        "arrests",
+        "burned",
+        "cage",
+        "cnn",
+        "figure",
+        "isis",
+        "jordanian",
+        "killing",
+        "linked",
+        "personnel",
+        "pilot",
+        "syria",
+        "us"
+      ],
+      "ts": 1797393569
+    },
+    {
+      "tokens": [
+        "ceasefires",
+        "christmas",
+        "confirms",
+        "russia",
+        "ukraine",
+        "year"
+      ],
+      "ts": 1797393572
     }
   ]
 }
