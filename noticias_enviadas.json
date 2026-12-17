@@ -348,172 +348,21 @@
     "https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797448282,
     "https://theverge.com/games/1056824/meta-muse-windows-app": 1797448285,
     "https://bbc.com/news/articles/cm4gn138dl9wo": 1797448289,
-    "https://bbc.com/sport/football/articles/cjr4gy66nn0eo": 1797448293
+    "https://bbc.com/sport/football/articles/cjr4gy66nn0eo": 1797448293,
+    "https://cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl": 1797521145,
+    "https://bbc.com/news/articles/c52e8997z3zwo": 1797521149,
+    "https://cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html": 1797521153,
+    "https://cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html": 1797521157,
+    "https://cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html": 1797521161,
+    "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment": 1797521165,
+    "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat": 1797521168,
+    "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns": 1797521172,
+    "https://theverge.com/tech/1057430/nvidia-chip-theft-california": 1797521175,
+    "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": 1797521180,
+    "https://bbc.com/news/articles/cwdr18prkzj2o": 1797521183,
+    "https://bbc.com/sport/football/articles/c6lyw05nr03eo": 1797521188
   },
   "titulos": [
-    {
-      "tokens": [
-        "ahead",
-        "avert",
-        "cnn",
-        "deadline",
-        "government",
-        "midnight",
-        "politics",
-        "senate",
-        "shutdown",
-        "votes"
-      ],
-      "ts": 1797207188
-    },
-    {
-      "tokens": [
-        "2028",
-        "ahead",
-        "effort",
-        "gop",
-        "overboard",
-        "toss",
-        "vance"
-      ],
-      "ts": 1797207192
-    },
-    {
-      "tokens": [
-        "cracks",
-        "fed",
-        "great",
-        "machine",
-        "money",
-        "screws",
-        "streets",
-        "turns",
-        "wall"
-      ],
-      "ts": 1797207196
-    },
-    {
-      "tokens": [
-        "activists",
-        "berkshire",
-        "buffett",
-        "death",
-        "hathaway",
-        "leave",
-        "reports",
-        "vulnerable",
-        "wsj"
-      ],
-      "ts": 1797207199
-    },
-    {
-      "tokens": [
-        "all",
-        "approval",
-        "cnbc",
-        "hit",
-        "inflation",
-        "just",
-        "low",
-        "rating",
-        "shows",
-        "survey",
-        "time",
-        "trump"
-      ],
-      "ts": 1797207203
-    },
-    {
-      "tokens": [
-        "acquisitions",
-        "bitcoin",
-        "change",
-        "etf",
-        "goldman",
-        "income",
-        "playbook",
-        "sachs",
-        "scraps"
-      ],
-      "ts": 1797207206
-    },
-    {
-      "tokens": [
-        "117",
-        "contracts",
-        "crypto",
-        "event",
-        "halves",
-        "increase",
-        "nearly",
-        "robinhood",
-        "trading",
-        "volume"
-      ],
-      "ts": 1797207210
-    },
-    {
-      "tokens": [
-        "addresses",
-        "adds",
-        "deposits",
-        "freezes",
-        "post",
-        "quantum",
-        "sapling",
-        "testnet",
-        "zcash"
-      ],
-      "ts": 1797207213
-    },
-    {
-      "tokens": [
-        "ai",
-        "cyberattacks",
-        "derailed",
-        "games",
-        "researchers",
-        "video"
-      ],
-      "ts": 1797207217
-    },
-    {
-      "tokens": [
-        "ai",
-        "coming",
-        "get",
-        "hackpocalypse",
-        "here",
-        "ready",
-        "you"
-      ],
-      "ts": 1797207221
-    },
-    {
-      "tokens": [
-        "500",
-        "applies",
-        "china",
-        "jobs",
-        "lands",
-        "none",
-        "student",
-        "top",
-        "unemployment"
-      ],
-      "ts": 1797207224
-    },
-    {
-      "tokens": [
-        "back",
-        "doldrums",
-        "energy",
-        "rise",
-        "robins",
-        "stoke"
-      ],
-      "ts": 1797207228
-    },
     {
       "tokens": [
         "america",
@@ -1175,6 +1024,184 @@
         "man"
       ],
       "ts": 1797448293
+    },
+    {
+      "tokens": [
+        "beijings",
+        "china",
+        "chips",
+        "cnn",
+        "export",
+        "foreign",
+        "he",
+        "ministry",
+        "told",
+        "trump",
+        "willing",
+        "xi"
+      ],
+      "ts": 1797521145
+    },
+    {
+      "tokens": [
+        "agrees",
+        "appeal",
+        "carroll",
+        "case",
+        "court",
+        "hear",
+        "jean",
+        "supreme",
+        "trump",
+        "us"
+      ],
+      "ts": 1797521149
+    },
+    {
+      "tokens": [
+        "15",
+        "2027",
+        "drops",
+        "economy",
+        "frozen",
+        "homebuilders",
+        "housing",
+        "impact",
+        "low",
+        "market",
+        "sentiment",
+        "warn",
+        "year"
+      ],
+      "ts": 1797521153
+    },
+    {
+      "tokens": [
+        "airlines",
+        "american",
+        "changing",
+        "first",
+        "flyer",
+        "frequent",
+        "here",
+        "hikes",
+        "requirements",
+        "status",
+        "time",
+        "years"
+      ],
+      "ts": 1797521157
+    },
+    {
+      "tokens": [
+        "ai",
+        "apple",
+        "capping",
+        "gives",
+        "just",
+        "reasons",
+        "siri",
+        "try",
+        "users"
+      ],
+      "ts": 1797521161
+    },
+    {
+      "tokens": [
+        "1",
+        "5m",
+        "despite",
+        "eth",
+        "ethereum",
+        "exit",
+        "figment",
+        "holds",
+        "queue",
+        "staking"
+      ],
+      "ts": 1797521165
+    },
+    {
+      "tokens": [
+        "advance",
+        "ai",
+        "bitcoin",
+        "claims",
+        "cryptographic",
+        "immediate",
+        "no",
+        "paper",
+        "poses",
+        "threat"
+      ],
+      "ts": 1797521168
+    },
+    {
+      "tokens": [
+        "admits",
+        "bitcoin",
+        "cash",
+        "downturns",
+        "eyes",
+        "overissuance",
+        "strategy",
+        "strc"
+      ],
+      "ts": 1797521172
+    },
+    {
+      "tokens": [
+        "200",
+        "cargo",
+        "chips",
+        "heist",
+        "million",
+        "nvidia",
+        "recovered",
+        "stolen"
+      ],
+      "ts": 1797521175
+    },
+    {
+      "tokens": [
+        "ai",
+        "development",
+        "giants",
+        "halt",
+        "states",
+        "sue",
+        "ultrahazardous"
+      ],
+      "ts": 1797521180
+    },
+    {
+      "tokens": [
+        "000",
+        "2",
+        "biggest",
+        "free",
+        "prisoners",
+        "russia",
+        "swap",
+        "ukraine",
+        "war"
+      ],
+      "ts": 1797521183
+    },
+    {
+      "tokens": [
+        "city",
+        "cup",
+        "efl",
+        "europe",
+        "if",
+        "man",
+        "qualify",
+        "still",
+        "they",
+        "win"
+      ],
+      "ts": 1797521188
     }
   ]
 }
