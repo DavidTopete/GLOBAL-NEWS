@@ -372,169 +372,21 @@
     "https://theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab": 1797521683,
     "https://theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on": 1797521686,
     "https://bbc.com/sport/football/articles/ck792pyq3z9po": 1797521691,
-    "https://bbc.com/sport/cricket/articles/cmz9d824x33vo": 1797521695
+    "https://bbc.com/sport/cricket/articles/cmz9d824x33vo": 1797521695,
+    "https://bloomberg.com/news/articles/2026-12-17/coal-use-to-hit-new-record-on-war-driven-gas-rally-iea-says": 1797607506,
+    "https://bbc.com/news/live/cmgqx40vkwwjt": 1797607510,
+    "https://cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html": 1797607514,
+    "https://cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html": 1797607517,
+    "https://cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html": 1797607521,
+    "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis": 1797607524,
+    "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027": 1797607528,
+    "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins": 1797607532,
+    "https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 1797607535,
+    "https://bbc.com/news/articles/cqe8770kw60go": 1797607539,
+    "https://cnn.com/2026/12/17/politics/live-news/howard-lutnick-testimony-nvidia": 1797607543,
+    "https://cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk": 1797607547
   },
   "titulos": [
-    {
-      "tokens": [
-        "america",
-        "changed",
-        "dollar",
-        "fears",
-        "rally",
-        "sell"
-      ],
-      "ts": 1797313497
-    },
-    {
-      "tokens": [
-        "eisenkot",
-        "florida",
-        "gadi",
-        "host",
-        "israeli",
-        "next",
-        "pm",
-        "trump",
-        "week"
-      ],
-      "ts": 1797313500
-    },
-    {
-      "tokens": [
-        "await",
-        "bank",
-        "central",
-        "decisions",
-        "dollar",
-        "edges",
-        "higher",
-        "key",
-        "slew",
-        "traders"
-      ],
-      "ts": 1797313504
-    },
-    {
-      "tokens": [
-        "10",
-        "5",
-        "astrazeneca",
-        "billion",
-        "deal",
-        "nears",
-        "report",
-        "rhythm"
-      ],
-      "ts": 1797313508
-    },
-    {
-      "tokens": [
-        "atomic",
-        "cyberattacks",
-        "origin",
-        "outages",
-        "tracking",
-        "uk"
-      ],
-      "ts": 1797313511
-    },
-    {
-      "tokens": [
-        "30b",
-        "addresses",
-        "bitcoin",
-        "holders",
-        "moved",
-        "quantum",
-        "vulnerable",
-        "week"
-      ],
-      "ts": 1797313515
-    },
-    {
-      "tokens": [
-        "3",
-        "9",
-        "bitcoin",
-        "gain",
-        "losing",
-        "nearly",
-        "snaps",
-        "streak",
-        "week"
-      ],
-      "ts": 1797313520
-    },
-    {
-      "tokens": [
-        "521",
-        "back",
-        "bitcoin",
-        "devs",
-        "digest",
-        "fork",
-        "hodlers",
-        "og",
-        "selling",
-        "urgent",
-        "vitalik"
-      ],
-      "ts": 1797313523
-    },
-    {
-      "tokens": [
-        "ai",
-        "anthropic",
-        "boss",
-        "don",
-        "know",
-        "models",
-        "we",
-        "work"
-      ],
-      "ts": 1797313527
-    },
-    {
-      "tokens": [
-        "assets",
-        "azim",
-        "bets",
-        "diversify",
-        "family",
-        "infrastructure",
-        "office",
-        "portfolio",
-        "premjis"
-      ],
-      "ts": 1797313530
-    },
-    {
-      "tokens": [
-        "china",
-        "conditions",
-        "dozens",
-        "earthquake",
-        "freezing",
-        "killed",
-        "scores",
-        "trapped"
-      ],
-      "ts": 1797313534
-    },
-    {
-      "tokens": [
-        "39",
-        "aid",
-        "china",
-        "earthquake",
-        "kills",
-        "rescuers",
-        "rush",
-        "survivors"
-      ],
-      "ts": 1797313538
-    },
     {
       "tokens": [
         "board",
@@ -1371,6 +1223,177 @@
         "stokes"
       ],
       "ts": 1797521695
+    },
+    {
+      "tokens": [
+        "coal",
+        "demand",
+        "driven",
+        "gas",
+        "iea",
+        "rally",
+        "record",
+        "set",
+        "war"
+      ],
+      "ts": 1797607506
+    },
+    {
+      "tokens": [
+        "bill",
+        "epstein",
+        "he",
+        "house",
+        "overriding",
+        "trump",
+        "us",
+        "vetoes",
+        "vote"
+      ],
+      "ts": 1797607510
+    },
+    {
+      "tokens": [
+        "chains",
+        "chipotles",
+        "grill",
+        "liners",
+        "nonstick",
+        "other",
+        "removal",
+        "sell",
+        "tougher"
+      ],
+      "ts": 1797607514
+    },
+    {
+      "tokens": [
+        "ai",
+        "chicago",
+        "dangerous",
+        "fed",
+        "goolsbee",
+        "inflation",
+        "posing",
+        "threat",
+        "warns"
+      ],
+      "ts": 1797607517
+    },
+    {
+      "tokens": [
+        "agents",
+        "ai",
+        "army",
+        "bankers",
+        "getting",
+        "jpmorgan",
+        "rich",
+        "small",
+        "ultra"
+      ],
+      "ts": 1797607521
+    },
+    {
+      "tokens": [
+        "10b",
+        "2026",
+        "ai",
+        "chainalysis",
+        "crypto",
+        "hits",
+        "record",
+        "reshapes",
+        "security",
+        "theft",
+        "threats"
+      ],
+      "ts": 1797607524
+    },
+    {
+      "tokens": [
+        "2027",
+        "billions",
+        "crypto",
+        "etfs",
+        "face",
+        "outflows",
+        "recovery",
+        "uncertain",
+        "us"
+      ],
+      "ts": 1797607528
+    },
+    {
+      "tokens": [
+        "engine",
+        "find",
+        "growth",
+        "memecoins",
+        "stocks",
+        "tokenized",
+        "unlikely"
+      ],
+      "ts": 1797607532
+    },
+    {
+      "tokens": [
+        "ai",
+        "end",
+        "meredith",
+        "messaging",
+        "private",
+        "signals",
+        "two",
+        "warns",
+        "whittaker",
+        "within",
+        "years"
+      ],
+      "ts": 1797607535
+    },
+    {
+      "tokens": [
+        "1",
+        "9bn",
+        "addictive",
+        "features",
+        "fined",
+        "stop",
+        "tiktok",
+        "told"
+      ],
+      "ts": 1797607539
+    },
+    {
+      "tokens": [
+        "china",
+        "chip",
+        "exports",
+        "hearing",
+        "howard",
+        "live",
+        "lutnick",
+        "nvidia",
+        "senate",
+        "testifies",
+        "updates"
+      ],
+      "ts": 1797607543
+    },
+    {
+      "tokens": [
+        "barred",
+        "cnn",
+        "duterte",
+        "impeached",
+        "philippine",
+        "president",
+        "running",
+        "sara",
+        "vice"
+      ],
+      "ts": 1797607547
     }
   ]
 }
