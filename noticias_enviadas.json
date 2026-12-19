@@ -384,184 +384,21 @@
     "https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 1797607535,
     "https://bbc.com/news/articles/cqe8770kw60go": 1797607539,
     "https://cnn.com/2026/12/17/politics/live-news/howard-lutnick-testimony-nvidia": 1797607543,
-    "https://cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk": 1797607547
+    "https://cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk": 1797607547,
+    "https://cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl": 1797646883,
+    "https://cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation": 1797646887,
+    "https://cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html": 1797646891,
+    "https://cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html": 1797646895,
+    "https://cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html": 1797646899,
+    "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": 1797646903,
+    "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": 1797646907,
+    "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": 1797646910,
+    "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": 1797646914,
+    "https://theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble": 1797646918,
+    "https://cnn.com/2026/12/17/politics/kirsten-davies-cyber-nominee-qanon": 1797646928,
+    "https://bbc.com/sport/football/articles/ck9870ey46d1o": 1797646932
   },
   "titulos": [
-    {
-      "tokens": [
-        "board",
-        "democrats",
-        "get",
-        "majority",
-        "proof",
-        "republicans",
-        "try",
-        "veto",
-        "where"
-      ],
-      "ts": 1797377243
-    },
-    {
-      "tokens": [
-        "californias",
-        "cnn",
-        "commute",
-        "court",
-        "death",
-        "governors",
-        "hundreds",
-        "lawyers",
-        "move",
-        "presses",
-        "sentences",
-        "supreme"
-      ],
-      "ts": 1797377247
-    },
-    {
-      "tokens": [
-        "401",
-        "employer",
-        "financial",
-        "here",
-        "planners",
-        "say",
-        "should",
-        "skip",
-        "you",
-        "your"
-      ],
-      "ts": 1797377252
-    },
-    {
-      "tokens": [
-        "ai",
-        "check",
-        "giant",
-        "if",
-        "industrial",
-        "khouw",
-        "mike",
-        "portfolio",
-        "sleepy",
-        "volatility",
-        "wrecking",
-        "your"
-      ],
-      "ts": 1797377256
-    },
-    {
-      "tokens": [
-        "big",
-        "earnings",
-        "here",
-        "moves",
-        "options",
-        "oracle",
-        "see",
-        "traders",
-        "trades"
-      ],
-      "ts": 1797377261
-    },
-    {
-      "tokens": [
-        "ban",
-        "contracts",
-        "court",
-        "kalshi",
-        "massachusetts",
-        "sports",
-        "top",
-        "upholds"
-      ],
-      "ts": 1797377264
-    },
-    {
-      "tokens": [
-        "federal",
-        "kicks",
-        "licensing",
-        "off",
-        "regulator",
-        "rules",
-        "stablecoin",
-        "under",
-        "us"
-      ],
-      "ts": 1797377269
-    },
-    {
-      "tokens": [
-        "3m",
-        "akira",
-        "disrupts",
-        "following",
-        "network",
-        "ransomware",
-        "seizure",
-        "us",
-        "usdt"
-      ],
-      "ts": 1797377273
-    },
-    {
-      "tokens": [
-        "daily",
-        "driverless",
-        "freight",
-        "kodiak",
-        "launches",
-        "runs",
-        "texas"
-      ],
-      "ts": 1797377277
-    },
-    {
-      "tokens": [
-        "can",
-        "chatgpt",
-        "claims",
-        "computer",
-        "faster",
-        "openai",
-        "skydive",
-        "use",
-        "you",
-        "your"
-      ],
-      "ts": 1797377281
-    },
-    {
-      "tokens": [
-        "burnham",
-        "end",
-        "g20",
-        "him",
-        "invasion",
-        "killing",
-        "now",
-        "putin",
-        "tells",
-        "ukraine",
-        "urges",
-        "war"
-      ],
-      "ts": 1797377285
-    },
-    {
-      "tokens": [
-        "begins",
-        "concedes",
-        "diplomacy",
-        "eu",
-        "g20",
-        "imbalances",
-        "trade",
-        "xi"
-      ],
-      "ts": 1797377288
-    },
     {
       "tokens": [
         "cnn",
@@ -1394,6 +1231,184 @@
         "vice"
       ],
       "ts": 1797607547
+    },
+    {
+      "tokens": [
+        "ai",
+        "canada",
+        "checklist",
+        "cnn",
+        "cyberattacks",
+        "emergency",
+        "enabled",
+        "issues",
+        "warns"
+      ],
+      "ts": 1797646883
+    },
+    {
+      "tokens": [
+        "cnn",
+        "cuba",
+        "high",
+        "level",
+        "military",
+        "operation",
+        "planning",
+        "politics",
+        "potential",
+        "say",
+        "sources",
+        "underway",
+        "us"
+      ],
+      "ts": 1797646887
+    },
+    {
+      "tokens": [
+        "clear",
+        "competition",
+        "cramer",
+        "heats",
+        "jim",
+        "rideshare",
+        "robotaxi",
+        "steer",
+        "stocks",
+        "these",
+        "two"
+      ],
+      "ts": 1797646891
+    },
+    {
+      "tokens": [
+        "boj",
+        "brace",
+        "core",
+        "decision",
+        "highest",
+        "inflation",
+        "japan",
+        "markets",
+        "surges",
+        "year"
+      ],
+      "ts": 1797646895
+    },
+    {
+      "tokens": [
+        "cramer",
+        "didnt",
+        "fears",
+        "jim",
+        "materialize",
+        "soared",
+        "stocks",
+        "streets",
+        "wall",
+        "worst"
+      ],
+      "ts": 1797646899
+    },
+    {
+      "tokens": [
+        "australia",
+        "coinbase",
+        "futures",
+        "joins",
+        "offering",
+        "okx",
+        "perpetual",
+        "retail"
+      ],
+      "ts": 1797646903
+    },
+    {
+      "tokens": [
+        "964m",
+        "agrees",
+        "anti",
+        "app",
+        "block",
+        "cash",
+        "failures",
+        "laundering",
+        "money",
+        "penalty"
+      ],
+      "ts": 1797646907
+    },
+    {
+      "tokens": [
+        "8b",
+        "ai",
+        "crypto",
+        "digest",
+        "hackers",
+        "haul",
+        "hit",
+        "hodlers",
+        "ipos",
+        "korean",
+        "north",
+        "record"
+      ],
+      "ts": 1797646910
+    },
+    {
+      "tokens": [
+        "ai",
+        "center",
+        "congress",
+        "data",
+        "law",
+        "massive",
+        "metas",
+        "permitting",
+        "putting",
+        "test"
+      ],
+      "ts": 1797646914
+    },
+    {
+      "tokens": [
+        "2027",
+        "ces",
+        "dreame",
+        "drops",
+        "financial",
+        "signs",
+        "trouble"
+      ],
+      "ts": 1797646918
+    },
+    {
+      "tokens": [
+        "amplified",
+        "cnn",
+        "content",
+        "cybersecurity",
+        "house",
+        "job",
+        "pick",
+        "politics",
+        "qanon",
+        "top",
+        "trumps",
+        "white"
+      ],
+      "ts": 1797646928
+    },
+    {
+      "tokens": [
+        "blobby",
+        "mr",
+        "predictions",
+        "sutton",
+        "things",
+        "wild"
+      ],
+      "ts": 1797646932
     }
   ]
 }
