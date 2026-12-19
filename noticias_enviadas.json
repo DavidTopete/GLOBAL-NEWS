@@ -396,176 +396,21 @@
     "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": 1797646914,
     "https://theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble": 1797646918,
     "https://cnn.com/2026/12/17/politics/kirsten-davies-cyber-nominee-qanon": 1797646928,
-    "https://bbc.com/sport/football/articles/ck9870ey46d1o": 1797646932
+    "https://bbc.com/sport/football/articles/ck9870ey46d1o": 1797646932,
+    "https://bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance": 1797691502,
+    "https://cnn.com/2026/12/18/politics/trump-epstein-veto-nvidia-lutnick": 1797691506,
+    "https://cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html": 1797691510,
+    "https://cnbc.com/2026/12/18/copper-price-forecast.html": 1797691515,
+    "https://cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html": 1797691520,
+    "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara": 1797691524,
+    "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees": 1797691528,
+    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt": 1797691531,
+    "https://theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": 1797691535,
+    "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 1797691539,
+    "https://cnn.com/2026/12/18/business/college-football-playoff-expansion-cost": 1797691543,
+    "https://bbc.com/sport/football/articles/c804www9gqpwo": 1797691547
   },
   "titulos": [
-    {
-      "tokens": [
-        "cnn",
-        "defend",
-        "g20",
-        "invasion",
-        "invitation",
-        "live",
-        "putin",
-        "summit",
-        "trumps",
-        "ukraine",
-        "uses",
-        "world"
-      ],
-      "ts": 1797393514
-    },
-    {
-      "tokens": [
-        "against",
-        "case",
-        "classified",
-        "comey",
-        "ex",
-        "fbi",
-        "head",
-        "james",
-        "judge",
-        "leak",
-        "tosses"
-      ],
-      "ts": 1797393518
-    },
-    {
-      "tokens": [
-        "bitcoin",
-        "compound",
-        "concerns",
-        "headwinds",
-        "macro",
-        "security",
-        "weakens"
-      ],
-      "ts": 1797393522
-    },
-    {
-      "tokens": [
-        "cramer",
-        "lightning",
-        "me",
-        "now",
-        "right",
-        "round",
-        "skydance"
-      ],
-      "ts": 1797393542
-    },
-    {
-      "tokens": [
-        "live",
-        "market",
-        "stock",
-        "today",
-        "updates"
-      ],
-      "ts": 1797393546
-    },
-    {
-      "tokens": [
-        "breach",
-        "discloses",
-        "etherscan",
-        "linked",
-        "microsoft",
-        "server",
-        "vulnerabilities"
-      ],
-      "ts": 1797393550
-    },
-    {
-      "tokens": [
-        "150m",
-        "apart",
-        "down",
-        "drifts",
-        "exchange",
-        "falls",
-        "plan",
-        "recovery",
-        "shuts",
-        "successor"
-      ],
-      "ts": 1797393554
-    },
-    {
-      "tokens": [
-        "47k",
-        "ahead",
-        "below",
-        "bitcoin",
-        "rise",
-        "slips",
-        "stocks",
-        "talks",
-        "trump",
-        "us",
-        "xi"
-      ],
-      "ts": 1797393557
-    },
-    {
-      "tokens": [
-        "20",
-        "bank",
-        "budget",
-        "cybersecurity",
-        "double",
-        "kotak",
-        "share",
-        "spending",
-        "technology"
-      ],
-      "ts": 1797393561
-    },
-    {
-      "tokens": [
-        "27",
-        "3",
-        "ai",
-        "apples",
-        "expands",
-        "ios",
-        "siri",
-        "update"
-      ],
-      "ts": 1797393565
-    },
-    {
-      "tokens": [
-        "alive",
-        "arrests",
-        "burned",
-        "cage",
-        "cnn",
-        "figure",
-        "isis",
-        "jordanian",
-        "killing",
-        "linked",
-        "personnel",
-        "pilot",
-        "syria",
-        "us"
-      ],
-      "ts": 1797393569
-    },
-    {
-      "tokens": [
-        "ceasefires",
-        "christmas",
-        "confirms",
-        "russia",
-        "ukraine",
-        "year"
-      ],
-      "ts": 1797393572
-    },
     {
       "tokens": [
         "10",
@@ -1409,6 +1254,172 @@
         "wild"
       ],
       "ts": 1797646932
+    },
+    {
+      "tokens": [
+        "china",
+        "drone",
+        "hub",
+        "india",
+        "manufacturing",
+        "plans",
+        "reduce",
+        "reliance"
+      ],
+      "ts": 1797691502
+    },
+    {
+      "tokens": [
+        "administration",
+        "epstein",
+        "nvidia",
+        "tell",
+        "trump",
+        "us"
+      ],
+      "ts": 1797691506
+    },
+    {
+      "tokens": [
+        "ai",
+        "driven",
+        "fed",
+        "higher",
+        "inflation",
+        "interest",
+        "likely",
+        "president",
+        "rates",
+        "require",
+        "williams",
+        "york"
+      ],
+      "ts": 1797691510
+    },
+    {
+      "tokens": [
+        "2027",
+        "ai",
+        "can",
+        "copper",
+        "fading",
+        "forecast",
+        "market",
+        "metals",
+        "price",
+        "rally",
+        "trade"
+      ],
+      "ts": 1797691515
+    },
+    {
+      "tokens": [
+        "100",
+        "anthropic",
+        "demand",
+        "join",
+        "nasdaq",
+        "next",
+        "set",
+        "shares",
+        "should",
+        "week"
+      ],
+      "ts": 1797691520
+    },
+    {
+      "tokens": [
+        "bitget",
+        "crypto",
+        "dubai",
+        "license",
+        "margin",
+        "secures",
+        "spot",
+        "trading"
+      ],
+      "ts": 1797691524
+    },
+    {
+      "tokens": [
+        "36",
+        "5k",
+        "agrees",
+        "costs",
+        "financial",
+        "justin",
+        "legal",
+        "liberty",
+        "pay",
+        "sun",
+        "world"
+      ],
+      "ts": 1797691528
+    },
+    {
+      "tokens": [
+        "53m",
+        "aave",
+        "clear",
+        "contribution",
+        "debt",
+        "ethereum",
+        "kelp",
+        "treasury",
+        "weighs"
+      ],
+      "ts": 1797691531
+    },
+    {
+      "tokens": [
+        "disaster",
+        "snap",
+        "specs"
+      ],
+      "ts": 1797691535
+    },
+    {
+      "tokens": [
+        "anthropic",
+        "biology",
+        "claudes",
+        "discoveries",
+        "scientists",
+        "test",
+        "thousands",
+        "wants"
+      ],
+      "ts": 1797691539
+    },
+    {
+      "tokens": [
+        "25",
+        "business",
+        "city",
+        "cnn",
+        "college",
+        "cost",
+        "expansions",
+        "fill",
+        "football",
+        "hidden",
+        "million",
+        "playoff",
+        "scrambling",
+        "void"
+      ],
+      "ts": 1797691543
+    },
+    {
+      "tokens": [
+        "city",
+        "happy",
+        "join",
+        "man",
+        "maresca",
+        "players"
+      ],
+      "ts": 1797691547
     }
   ]
 }
