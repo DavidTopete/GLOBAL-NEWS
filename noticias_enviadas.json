@@ -420,7 +420,19 @@
     "https://theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business": 1797729659,
     "https://theverge.com/entertainment/1059453/gta-6-ai-epic-games": 1797729664,
     "https://bbc.com/sport/football/articles/cqx2e20mdg6ko": 1797729668,
-    "https://bbc.com/sport/football/articles/cqwy0y94226eo": 1797729672
+    "https://bbc.com/sport/football/articles/cqwy0y94226eo": 1797729672,
+    "https://cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc": 1797778494,
+    "https://cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout": 1797778499,
+    "https://cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html": 1797778502,
+    "https://bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout": 1797778506,
+    "https://cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html": 1797778509,
+    "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations": 1797778513,
+    "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization": 1797778516,
+    "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high": 1797778520,
+    "https://bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator": 1797778523,
+    "https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 1797778527,
+    "https://cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl": 1797778531,
+    "https://bbc.com/news/articles/ck1wrwzzd1vxo": 1797778534
   },
   "titulos": [
     {
@@ -1442,6 +1454,181 @@
         "violence"
       ],
       "ts": 1797729672
+    },
+    {
+      "tokens": [
+        "administration",
+        "attack",
+        "dc",
+        "inside",
+        "iranian",
+        "scramble",
+        "security",
+        "threats",
+        "trump"
+      ],
+      "ts": 1797778494
+    },
+    {
+      "tokens": [
+        "cnn",
+        "epstein",
+        "fallout",
+        "house",
+        "officials",
+        "political",
+        "politics",
+        "prepared",
+        "some",
+        "splits",
+        "trump",
+        "veto",
+        "wasnt",
+        "white",
+        "worry"
+      ],
+      "ts": 1797778499
+    },
+    {
+      "tokens": [
+        "amaro",
+        "avengers",
+        "ceo",
+        "disney",
+        "doomsday",
+        "focus",
+        "josh",
+        "one",
+        "puts",
+        "strategy"
+      ],
+      "ts": 1797778502
+    },
+    {
+      "tokens": [
+        "400",
+        "billion",
+        "bitcoin",
+        "losses",
+        "painful",
+        "paper",
+        "rout",
+        "top"
+      ],
+      "ts": 1797778506
+    },
+    {
+      "tokens": [
+        "cramers",
+        "every",
+        "guide",
+        "investing",
+        "investor",
+        "jim",
+        "learn",
+        "lessons",
+        "should",
+        "two"
+      ],
+      "ts": 1797778509
+    },
+    {
+      "tokens": [
+        "2027",
+        "budget",
+        "french",
+        "parliament",
+        "passes",
+        "stablecoin",
+        "swap",
+        "tax",
+        "without"
+      ],
+      "ts": 1797778513
+    },
+    {
+      "tokens": [
+        "bullish",
+        "equiniti",
+        "grants",
+        "relief",
+        "sec",
+        "staff",
+        "stock",
+        "tokenization"
+      ],
+      "ts": 1797778516
+    },
+    {
+      "tokens": [
+        "31",
+        "45k",
+        "bitcoin",
+        "high",
+        "interest",
+        "japan",
+        "raises",
+        "rates",
+        "reclaims",
+        "year"
+      ],
+      "ts": 1797778520
+    },
+    {
+      "tokens": [
+        "bessent",
+        "board",
+        "company",
+        "nvidia",
+        "security",
+        "senator",
+        "spoke",
+        "tells"
+      ],
+      "ts": 1797778523
+    },
+    {
+      "tokens": [
+        "ai",
+        "backlash",
+        "better",
+        "got",
+        "worse",
+        "year"
+      ],
+      "ts": 1797778527
+    },
+    {
+      "tokens": [
+        "cnn",
+        "fire",
+        "four",
+        "independent",
+        "israeli",
+        "killed",
+        "nepal",
+        "peacekeepers",
+        "probe",
+        "push",
+        "syria",
+        "un"
+      ],
+      "ts": 1797778531
+    },
+    {
+      "tokens": [
+        "accuses",
+        "attacking",
+        "cargo",
+        "country",
+        "nato",
+        "romania",
+        "russia",
+        "ships",
+        "three",
+        "waters"
+      ],
+      "ts": 1797778534
     }
   ]
 }
