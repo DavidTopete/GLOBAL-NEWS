@@ -408,169 +408,21 @@
     "https://theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": 1797691535,
     "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 1797691539,
     "https://cnn.com/2026/12/18/business/college-football-playoff-expansion-cost": 1797691543,
-    "https://bbc.com/sport/football/articles/c804www9gqpwo": 1797691547
+    "https://bbc.com/sport/football/articles/c804www9gqpwo": 1797691547,
+    "https://cnn.com/2026/12/18/politics/mike-johnson-trump-veto-epstein-files": 1797729629,
+    "https://cnn.com/2026/12/18/politics/nvidia-board-letter-congress": 1797729633,
+    "https://cnbc.com/2026/12/18/jim-cramers-guide-to-investing-anger-is-one-of-an-investors-worst-enemies.html": 1797729637,
+    "https://cnbc.com/2026/12/18/jim-cramers-guide-to-investing-dont-ignore-these-two-red-flags.html": 1797729641,
+    "https://cnbc.com/2026/12/18/jim-cramers-guide-to-investing-when-to-cut-your-losses-and-walk-away.html": 1797729644,
+    "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions": 1797729648,
+    "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch": 1797729652,
+    "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers": 1797729655,
+    "https://theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business": 1797729659,
+    "https://theverge.com/entertainment/1059453/gta-6-ai-epic-games": 1797729664,
+    "https://bbc.com/sport/football/articles/cqx2e20mdg6ko": 1797729668,
+    "https://bbc.com/sport/football/articles/cqwy0y94226eo": 1797729672
   },
   "titulos": [
-    {
-      "tokens": [
-        "10",
-        "ambassador",
-        "inquiry",
-        "launches",
-        "leak",
-        "memo",
-        "no",
-        "trump",
-        "uk"
-      ],
-      "ts": 1797448253
-    },
-    {
-      "tokens": [
-        "illegally",
-        "invaded",
-        "kushner",
-        "russia",
-        "say",
-        "ukraine",
-        "whether",
-        "witkoff",
-        "wont"
-      ],
-      "ts": 1797448257
-    },
-    {
-      "tokens": [
-        "10",
-        "analysts",
-        "applaud",
-        "earnings",
-        "momentum",
-        "oracle",
-        "pops"
-      ],
-      "ts": 1797448260
-    },
-    {
-      "tokens": [
-        "ai",
-        "cites",
-        "fed",
-        "hikes",
-        "impact",
-        "points",
-        "president",
-        "rate",
-        "williams",
-        "york"
-      ],
-      "ts": 1797448264
-    },
-    {
-      "tokens": [
-        "economist",
-        "furman",
-        "harvard",
-        "jason",
-        "obama",
-        "portfolio",
-        "prof",
-        "save",
-        "taxes",
-        "top",
-        "tweaking",
-        "vanguard"
-      ],
-      "ts": 1797448268
-    },
-    {
-      "tokens": [
-        "circle",
-        "push",
-        "rules",
-        "sofi",
-        "stablecoin",
-        "toward",
-        "treasurys",
-        "us"
-      ],
-      "ts": 1797448271
-    },
-    {
-      "tokens": [
-        "44k",
-        "bitcoin",
-        "expected",
-        "fall",
-        "less",
-        "prices",
-        "producer",
-        "slides",
-        "us"
-      ],
-      "ts": 1797448275
-    },
-    {
-      "tokens": [
-        "blockchain",
-        "cloud",
-        "down",
-        "google",
-        "institutional",
-        "node",
-        "push",
-        "services",
-        "shuts"
-      ],
-      "ts": 1797448278
-    },
-    {
-      "tokens": [
-        "ai",
-        "better",
-        "getting",
-        "hiding",
-        "smarter"
-      ],
-      "ts": 1797448282
-    },
-    {
-      "tokens": [
-        "ai",
-        "app",
-        "muse",
-        "now",
-        "windows"
-      ],
-      "ts": 1797448285
-    },
-    {
-      "tokens": [
-        "000",
-        "3",
-        "begin",
-        "freed",
-        "largest",
-        "prisoner",
-        "russia",
-        "set",
-        "swap",
-        "ukraine",
-        "war"
-      ],
-      "ts": 1797448289
-    },
-    {
-      "tokens": [
-        "appeal",
-        "beginning",
-        "city",
-        "end",
-        "just",
-        "man"
-      ],
-      "ts": 1797448293
-    },
     {
       "tokens": [
         "beijings",
@@ -1420,6 +1272,176 @@
         "players"
       ],
       "ts": 1797691547
+    },
+    {
+      "tokens": [
+        "decision",
+        "defends",
+        "epstein",
+        "files",
+        "johnson",
+        "mike",
+        "override",
+        "trump",
+        "veto"
+      ],
+      "ts": 1797729629
+    },
+    {
+      "tokens": [
+        "administration",
+        "before",
+        "board",
+        "ceo",
+        "cnn",
+        "consulted",
+        "deciding",
+        "huang",
+        "jensen",
+        "nvidia",
+        "officials",
+        "politics",
+        "reinstate",
+        "reveals",
+        "top",
+        "trump"
+      ],
+      "ts": 1797729633
+    },
+    {
+      "tokens": [
+        "anger",
+        "cramers",
+        "enemies",
+        "guide",
+        "investing",
+        "investors",
+        "jim",
+        "one",
+        "worst"
+      ],
+      "ts": 1797729637
+    },
+    {
+      "tokens": [
+        "corporate",
+        "cramers",
+        "don",
+        "flags",
+        "guide",
+        "ignore",
+        "investing",
+        "jim",
+        "red",
+        "these",
+        "two"
+      ],
+      "ts": 1797729641
+    },
+    {
+      "tokens": [
+        "away",
+        "cramers",
+        "cut",
+        "guide",
+        "investing",
+        "jim",
+        "losses",
+        "walk",
+        "when",
+        "your"
+      ],
+      "ts": 1797729644
+    },
+    {
+      "tokens": [
+        "binance",
+        "eu",
+        "following",
+        "kucoin",
+        "restricts",
+        "sanctions",
+        "transactions"
+      ],
+      "ts": 1797729648
+    },
+    {
+      "tokens": [
+        "bittensor",
+        "emergency",
+        "kill",
+        "quantum",
+        "resistant",
+        "signatures",
+        "switch",
+        "upgrades"
+      ],
+      "ts": 1797729652
+    },
+    {
+      "tokens": [
+        "adopts",
+        "ai",
+        "bitcoin",
+        "centers",
+        "data",
+        "fees",
+        "grid",
+        "miners",
+        "power",
+        "texas"
+      ],
+      "ts": 1797729655
+    },
+    {
+      "tokens": [
+        "advertising",
+        "business",
+        "help",
+        "metas",
+        "muse",
+        "soon"
+      ],
+      "ts": 1797729659
+    },
+    {
+      "tokens": [
+        "ai",
+        "cant",
+        "course",
+        "gta",
+        "make",
+        "vi"
+      ],
+      "ts": 1797729664
+    },
+    {
+      "tokens": [
+        "1bn",
+        "3",
+        "breaking",
+        "cup",
+        "down",
+        "future",
+        "netflix",
+        "now",
+        "swoop",
+        "world"
+      ],
+      "ts": 1797729668
+    },
+    {
+      "tokens": [
+        "banned",
+        "celtic",
+        "fans",
+        "following",
+        "marseille",
+        "park",
+        "tie",
+        "violence"
+      ],
+      "ts": 1797729672
     }
   ]
 }
