@@ -1,18 +1,6 @@
 {
   "version": 2,
   "urls": {
-    "https://cnn.com/2026/11/27/business/oil-prices-rising-intl": 1795892278,
-    "https://cnn.com/2026/11/27/world/putin-lukashenko-ukraine-russia-mongolia-intl": 1795892282,
-    "https://cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html": 1795892286,
-    "https://cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html": 1795892293,
-    "https://cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html": 1795892297,
-    "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations": 1795892301,
-    "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound": 1795892304,
-    "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed": 1795892308,
-    "https://theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026": 1795892312,
-    "https://theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026": 1795892316,
-    "https://cnn.com/2026/11/27/health/beef-liver-organ-supplements-wellness": 1795892320,
-    "https://cnn.com/2026/11/27/middleeast/iraq-kurdish-trump-al-zaidi-intl": 1795892324,
     "https://cnn.com/2026/11/28/economy/us-airline-industry-consolidation": 1795979670,
     "https://cnn.com/2026/11/28/politics/trump-golf-course-storm-flooding": 1795979675,
     "https://cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html": 1795979678,
@@ -456,168 +444,21 @@
     "https://bbc.com/news/articles/cr4gnn7el4lyo": 1798469555,
     "https://bbc.com/news/articles/c3rrr5gdreveo": 1798469559,
     "https://cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl": 1798469564,
-    "https://bbc.com/sport/football/articles/c64gg37v8nv2o": 1798469570
+    "https://bbc.com/sport/football/articles/c64gg37v8nv2o": 1798469570,
+    "https://bbc.com/news/articles/crz99gl7dpdzo": 1798486277,
+    "https://cnn.com/2026/12/24/asia/japan-us-bases-spending-intl-hnk-ml": 1798486283,
+    "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html": 1798486286,
+    "https://cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html": 1798486290,
+    "https://cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html": 1798486296,
+    "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026": 1798486299,
+    "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": 1798486302,
+    "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": 1798486308,
+    "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798486317,
+    "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": 1798486320,
+    "https://cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl": 1798486328,
+    "https://bbc.com/news/articles/cq1j692ge977o": 1798486335
   },
   "titulos": [
-    {
-      "tokens": [
-        "business",
-        "cnn",
-        "heres",
-        "homeowners",
-        "jump",
-        "mortgage",
-        "payments",
-        "see",
-        "their",
-        "wave"
-      ],
-      "ts": 1798214458
-    },
-    {
-      "tokens": [
-        "china",
-        "earth",
-        "extension",
-        "rare",
-        "retreat",
-        "stocks",
-        "trade",
-        "truce",
-        "us"
-      ],
-      "ts": 1798214462
-    },
-    {
-      "tokens": [
-        "biggest",
-        "live",
-        "movers",
-        "today"
-      ],
-      "ts": 1798214466
-    },
-    {
-      "tokens": [
-        "2027",
-        "accelerating",
-        "ai",
-        "cyberattacks",
-        "damage",
-        "even",
-        "experts",
-        "warn"
-      ],
-      "ts": 1798214469
-    },
-    {
-      "tokens": [
-        "2026",
-        "ai",
-        "boom",
-        "korea",
-        "kospi",
-        "pop",
-        "reshaped",
-        "south",
-        "technology"
-      ],
-      "ts": 1798214472
-    },
-    {
-      "tokens": [
-        "bank",
-        "crypto",
-        "largest",
-        "rolls",
-        "russias",
-        "sberbank",
-        "trading"
-      ],
-      "ts": 1798214476
-    },
-    {
-      "tokens": [
-        "finalizes",
-        "oversight",
-        "rules",
-        "stablecoins",
-        "state",
-        "treasury",
-        "us"
-      ],
-      "ts": 1798214480
-    },
-    {
-      "tokens": [
-        "asian",
-        "bitcoin",
-        "cheer",
-        "china",
-        "christmas",
-        "find",
-        "stocks",
-        "trade",
-        "truce",
-        "us"
-      ],
-      "ts": 1798214484
-    },
-    {
-      "tokens": [
-        "25",
-        "aqaras",
-        "feature",
-        "off",
-        "only",
-        "percent",
-        "rich",
-        "smart",
-        "thermostat",
-        "today"
-      ],
-      "ts": 1798214487
-    },
-    {
-      "tokens": [
-        "ai",
-        "answers",
-        "away",
-        "drive",
-        "employees",
-        "knew",
-        "meta",
-        "might",
-        "publishers",
-        "traffic"
-      ],
-      "ts": 1798214491
-    },
-    {
-      "tokens": [
-        "activist",
-        "africa",
-        "anti",
-        "dead",
-        "matinyarare",
-        "rutendo",
-        "sanctions",
-        "shot",
-        "south",
-        "zimbabwean"
-      ],
-      "ts": 1798214494
-    },
-    {
-      "tokens": [
-        "balance",
-        "behind",
-        "edinburgh",
-        "perfect",
-        "resurgence"
-      ],
-      "ts": 1798214498
-    },
     {
       "tokens": [
         "advanced",
@@ -1121,6 +962,169 @@
         "ready"
       ],
       "ts": 1798469570
+    },
+    {
+      "tokens": [
+        "assassination",
+        "bbc",
+        "chief",
+        "fears",
+        "hamas",
+        "israel",
+        "official",
+        "palestinian",
+        "protection",
+        "put",
+        "tells",
+        "turkey",
+        "under"
+      ],
+      "ts": 1798486277
+    },
+    {
+      "tokens": [
+        "50",
+        "bases",
+        "boost",
+        "cnn",
+        "japan",
+        "military",
+        "support",
+        "us"
+      ],
+      "ts": 1798486283
+    },
+    {
+      "tokens": [
+        "live",
+        "market",
+        "stock",
+        "today",
+        "updates"
+      ],
+      "ts": 1798486286
+    },
+    {
+      "tokens": [
+        "altimeters",
+        "back",
+        "buying",
+        "cheap",
+        "coreweave",
+        "gerstner",
+        "got",
+        "ignore",
+        "nvidia",
+        "stocks",
+        "too"
+      ],
+      "ts": 1798486290
+    },
+    {
+      "tokens": [
+        "2027",
+        "bitcoin",
+        "challenge",
+        "concerns",
+        "cycle",
+        "demand",
+        "faces",
+        "four",
+        "hikes",
+        "institutional",
+        "major",
+        "quantum",
+        "rate",
+        "test",
+        "year"
+      ],
+      "ts": 1798486296
+    },
+    {
+      "tokens": [
+        "10b",
+        "2026",
+        "crypto",
+        "question",
+        "safe",
+        "where"
+      ],
+      "ts": 1798486299
+    },
+    {
+      "tokens": [
+        "50k",
+        "bitcoin",
+        "bottom",
+        "glassnode",
+        "market",
+        "taps",
+        "warns"
+      ],
+      "ts": 1798486302
+    },
+    {
+      "tokens": [
+        "6",
+        "biggest",
+        "crypto",
+        "questions",
+        "security",
+        "year"
+      ],
+      "ts": 1798486308
+    },
+    {
+      "tokens": [
+        "gets",
+        "os3",
+        "overhaul",
+        "r1",
+        "rabbit",
+        "rebirth",
+        "software"
+      ],
+      "ts": 1798486317
+    },
+    {
+      "tokens": [
+        "glasses",
+        "meta",
+        "netherlands",
+        "ordered",
+        "selling",
+        "smart",
+        "stop"
+      ],
+      "ts": 1798486320
+    },
+    {
+      "tokens": [
+        "ballistic",
+        "cnn",
+        "first",
+        "inside",
+        "missile",
+        "own",
+        "russia",
+        "strikes",
+        "time",
+        "ukraine",
+        "using",
+        "zelensky"
+      ],
+      "ts": 1798486328
+    },
+    {
+      "tokens": [
+        "asylum",
+        "cycling",
+        "elite",
+        "hotel",
+        "seeker",
+        "team"
+      ],
+      "ts": 1798486335
     }
   ]
 }
