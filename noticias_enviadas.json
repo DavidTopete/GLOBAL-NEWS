@@ -444,7 +444,19 @@
     "https://bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels": 1798469397,
     "https://bbc.com/sport/formula1/articles/cm5y11jj84zyo": 1798469401,
     "https://cnn.com/2026/12/27/health/pushing-failure-strength-training-wellness": 1798469405,
-    "https://bbc.com/sport/articles/c5744mkkp3z8o": 1798469409
+    "https://bbc.com/sport/articles/c5744mkkp3z8o": 1798469409,
+    "https://cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl": 1798469509,
+    "https://cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk": 1798469515,
+    "https://cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html": 1798469523,
+    "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html": 1798469527,
+    "https://cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html": 1798469530,
+    "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout": 1798469534,
+    "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach": 1798469548,
+    "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary": 1798469551,
+    "https://bbc.com/news/articles/cr4gnn7el4lyo": 1798469555,
+    "https://bbc.com/news/articles/c3rrr5gdreveo": 1798469559,
+    "https://cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl": 1798469564,
+    "https://bbc.com/sport/football/articles/c64gg37v8nv2o": 1798469570
   },
   "titulos": [
     {
@@ -938,6 +950,177 @@
         "your"
       ],
       "ts": 1798469409
+    },
+    {
+      "tokens": [
+        "attack",
+        "chief",
+        "cnn",
+        "eisenkot",
+        "first",
+        "hezbollah",
+        "israel",
+        "kills",
+        "major",
+        "military",
+        "office",
+        "since",
+        "took"
+      ],
+      "ts": 1798469509
+    },
+    {
+      "tokens": [
+        "christmas",
+        "cnn",
+        "drones",
+        "ends",
+        "missiles",
+        "pummel",
+        "russian",
+        "truce",
+        "ukraine"
+      ],
+      "ts": 1798469515
+    },
+    {
+      "tokens": [
+        "changed",
+        "economy",
+        "inflation",
+        "investors",
+        "level",
+        "little",
+        "state",
+        "treasury",
+        "weigh",
+        "yields"
+      ],
+      "ts": 1798469523
+    },
+    {
+      "tokens": [
+        "2027",
+        "ai",
+        "airbnb",
+        "cybersecurity",
+        "early",
+        "heitzmann",
+        "investor",
+        "makes",
+        "my",
+        "play",
+        "rick",
+        "top",
+        "weaponized"
+      ],
+      "ts": 1798469527
+    },
+    {
+      "tokens": [
+        "1",
+        "annual",
+        "bond",
+        "document",
+        "fiscal",
+        "government",
+        "japan",
+        "keep",
+        "next",
+        "sales",
+        "shows",
+        "steady",
+        "trillion",
+        "year"
+      ],
+      "ts": 1798469530
+    },
+    {
+      "tokens": [
+        "2",
+        "cracks",
+        "crypto",
+        "eus",
+        "mica",
+        "register",
+        "rollout",
+        "shows",
+        "years"
+      ],
+      "ts": 1798469534
+    },
+    {
+      "tokens": [
+        "breach",
+        "ethereum",
+        "exit",
+        "following",
+        "launchnodes",
+        "lido",
+        "operator",
+        "security",
+        "validators"
+      ],
+      "ts": 1798469548
+    },
+    {
+      "tokens": [
+        "bitcoin",
+        "can",
+        "mainstream",
+        "revolutionary",
+        "stay",
+        "went"
+      ],
+      "ts": 1798469551
+    },
+    {
+      "tokens": [
+        "biggest",
+        "country",
+        "headlines",
+        "west",
+        "year"
+      ],
+      "ts": 1798469555
+    },
+    {
+      "tokens": [
+        "actors",
+        "ai",
+        "being",
+        "dubbed",
+        "existence",
+        "fear",
+        "german",
+        "voice"
+      ],
+      "ts": 1798469559
+    },
+    {
+      "tokens": [
+        "blasts",
+        "cnn",
+        "deadly",
+        "election",
+        "factory",
+        "presidential",
+        "serbia",
+        "votes",
+        "wake"
+      ],
+      "ts": 1798469564
+    },
+    {
+      "tokens": [
+        "celtic",
+        "chiakha",
+        "gossip",
+        "links",
+        "move",
+        "ready"
+      ],
+      "ts": 1798469570
     }
   ]
 }
