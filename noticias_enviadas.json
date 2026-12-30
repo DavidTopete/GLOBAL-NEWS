@@ -1,18 +1,6 @@
 {
   "version": 2,
   "urls": {
-    "https://cnn.com/2026/11/28/economy/us-airline-industry-consolidation": 1795979670,
-    "https://cnn.com/2026/11/28/politics/trump-golf-course-storm-flooding": 1795979675,
-    "https://cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html": 1795979678,
-    "https://cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html": 1795979682,
-    "https://cnbc.com/2026/11/27/spain-election-trump-sanchez.html": 1795979685,
-    "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted": 1795979689,
-    "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation": 1795979692,
-    "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan": 1795979696,
-    "https://theverge.com/tech/1045337/samsung-recompose-ai-camera": 1795979699,
-    "https://theverge.com/tech/1043764/amazon-alexa-photo-frame-review": 1795979703,
-    "https://cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl": 1795979707,
-    "https://bbc.com/sport/rugby-union/articles/cm7021z6xze6o": 1795979711,
     "https://cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans": 1796083514,
     "https://cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl": 1796083518,
     "https://cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html": 1796083522,
@@ -456,184 +444,21 @@
     "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798486317,
     "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": 1798486320,
     "https://cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl": 1798486328,
-    "https://bbc.com/news/articles/cq1j692ge977o": 1798486335
+    "https://bbc.com/news/articles/cq1j692ge977o": 1798486335,
+    "https://bloomberg.com/news/articles/2026-12-29/uk-cannot-support-trump-s-strikes-against-cuba-miliband-says": 1798669385,
+    "https://bbc.com/news/articles/cm4gg0p7ljnyo": 1798669389,
+    "https://cnbc.com/2026/12/29/trump-cuba-china-taiwan.html": 1798669394,
+    "https://cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html": 1798669399,
+    "https://cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html": 1798669404,
+    "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": 1798669411,
+    "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": 1798669414,
+    "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": 1798669418,
+    "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training": 1798669423,
+    "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": 1798669427,
+    "https://bbc.com/sport/cricket/articles/cmy44l71k8ezo": 1798669432,
+    "https://bbc.com/sport/football/articles/c3dxx25428v0o": 1798669438
   },
   "titulos": [
-    {
-      "tokens": [
-        "advanced",
-        "bill",
-        "chips",
-        "cnn",
-        "export",
-        "hell",
-        "politics",
-        "restricting",
-        "sign",
-        "trump"
-      ],
-      "ts": 1798298490
-    },
-    {
-      "tokens": [
-        "china",
-        "chip",
-        "controls",
-        "he",
-        "law",
-        "ll",
-        "reprisals",
-        "sign",
-        "threatens",
-        "trump"
-      ],
-      "ts": 1798298494
-    },
-    {
-      "tokens": [
-        "china",
-        "chip",
-        "curbs",
-        "head",
-        "hit",
-        "months",
-        "sentiment",
-        "stocks",
-        "tighter",
-        "two",
-        "us",
-        "week",
-        "worst"
-      ],
-      "ts": 1798298497
-    },
-    {
-      "tokens": [
-        "332",
-        "billion",
-        "copper",
-        "even",
-        "faces",
-        "gap",
-        "investment",
-        "mining",
-        "prices",
-        "slide"
-      ],
-      "ts": 1798298501
-    },
-    {
-      "tokens": [
-        "49",
-        "bank",
-        "crypto",
-        "familys",
-        "gives",
-        "proposed",
-        "sheikh",
-        "source",
-        "spy",
-        "stake",
-        "trump",
-        "uae"
-      ],
-      "ts": 1798298504
-    },
-    {
-      "tokens": [
-        "christmas",
-        "coinbase",
-        "confirms",
-        "exploit",
-        "funds",
-        "safe",
-        "user"
-      ],
-      "ts": 1798298509
-    },
-    {
-      "tokens": [
-        "50k",
-        "bitcoin",
-        "first",
-        "holds",
-        "rally",
-        "santa",
-        "taps",
-        "time",
-        "two",
-        "weeks"
-      ],
-      "ts": 1798298512
-    },
-    {
-      "tokens": [
-        "282m",
-        "bitcoin",
-        "christmas",
-        "draw",
-        "etfs",
-        "eve",
-        "outflows",
-        "reversing",
-        "weekly"
-      ],
-      "ts": 1798298516
-    },
-    {
-      "tokens": [
-        "broadcast",
-        "christmas",
-        "eclipse",
-        "humanity",
-        "king",
-        "light",
-        "must",
-        "never",
-        "technology"
-      ],
-      "ts": 1798298519
-    },
-    {
-      "tokens": [
-        "300",
-        "adam",
-        "good",
-        "mosseris",
-        "negroni",
-        "tried",
-        "unfortunately",
-        "very"
-      ],
-      "ts": 1798298524
-    },
-    {
-      "tokens": [
-        "airspace",
-        "cnn",
-        "cruise",
-        "down",
-        "finland",
-        "missile",
-        "russian",
-        "shot",
-        "violated"
-      ],
-      "ts": 1798298528
-    },
-    {
-      "tokens": [
-        "2",
-        "alone",
-        "cnn",
-        "heartstrings",
-        "home",
-        "little",
-        "tug",
-        "year"
-      ],
-      "ts": 1798298532
-    },
     {
       "tokens": [
         "debris",
@@ -1125,6 +950,174 @@
         "team"
       ],
       "ts": 1798486335
+    },
+    {
+      "tokens": [
+        "against",
+        "cannot",
+        "cuba",
+        "miliband",
+        "strikes",
+        "support",
+        "trumps",
+        "uk"
+      ],
+      "ts": 1798669385
+    },
+    {
+      "tokens": [
+        "attack",
+        "china",
+        "criticism",
+        "cuba",
+        "defends",
+        "emergency",
+        "fierce",
+        "meeting",
+        "russia",
+        "un",
+        "us"
+      ],
+      "ts": 1798669389
+    },
+    {
+      "tokens": [
+        "chinas",
+        "cuba",
+        "mean",
+        "plans",
+        "strike",
+        "taiwan",
+        "trumps"
+      ],
+      "ts": 1798669394
+    },
+    {
+      "tokens": [
+        "amazon",
+        "doing",
+        "shares",
+        "something",
+        "unusual"
+      ],
+      "ts": 1798669399
+    },
+    {
+      "tokens": [
+        "178",
+        "avoid",
+        "billion",
+        "corporate",
+        "finds",
+        "gift",
+        "heirs",
+        "insiders",
+        "least",
+        "pass",
+        "study",
+        "tax",
+        "trusts",
+        "used"
+      ],
+      "ts": 1798669404
+    },
+    {
+      "tokens": [
+        "2",
+        "5",
+        "500",
+        "adds",
+        "bitcoin",
+        "btc",
+        "fall",
+        "holdings",
+        "per",
+        "share",
+        "strategy"
+      ],
+      "ts": 1798669411
+    },
+    {
+      "tokens": [
+        "1t",
+        "follows",
+        "payments",
+        "polygons",
+        "shift",
+        "stablecoin",
+        "toward",
+        "year"
+      ],
+      "ts": 1798669414
+    },
+    {
+      "tokens": [
+        "ai",
+        "citing",
+        "down",
+        "exploit",
+        "lender",
+        "risks",
+        "save",
+        "security",
+        "shut",
+        "solana"
+      ],
+      "ts": 1798669418
+    },
+    {
+      "tokens": [
+        "ai",
+        "been",
+        "data",
+        "months",
+        "personal",
+        "playstation",
+        "training",
+        "your"
+      ],
+      "ts": 1798669423
+    },
+    {
+      "tokens": [
+        "anthropic",
+        "claude",
+        "devices",
+        "feature",
+        "removes",
+        "scanned",
+        "silently",
+        "your"
+      ],
+      "ts": 1798669427
+    },
+    {
+      "tokens": [
+        "coach",
+        "england",
+        "fix",
+        "fleming",
+        "he",
+        "magician",
+        "needs",
+        "seven",
+        "time",
+        "top"
+      ],
+      "ts": 1798669432
+    },
+    {
+      "tokens": [
+        "backfired",
+        "balogun",
+        "ban",
+        "cup",
+        "pochettino",
+        "row",
+        "usa",
+        "world"
+      ],
+      "ts": 1798669438
     }
   ]
 }
