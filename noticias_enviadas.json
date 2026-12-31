@@ -1,30 +1,6 @@
 {
   "version": 2,
   "urls": {
-    "https://cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans": 1796083514,
-    "https://cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl": 1796083518,
-    "https://cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html": 1796083522,
-    "https://cnbc.com/2026/11/29/netflix-gaming-strategy.html": 1796083525,
-    "https://bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance": 1796083529,
-    "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest": 1796083533,
-    "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts": 1796083536,
-    "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong": 1796083541,
-    "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796083545,
-    "https://theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday": 1796083551,
-    "https://bbc.com/sport/football/articles/cm3egp9x124lo": 1796083555,
-    "https://bbc.com/sport/formula1/articles/cwe85zdmgzjeo": 1796083559,
-    "https://cnn.com/2026/11/30/politics/democrats-trump-impeachment-lessons": 1796135528,
-    "https://cnn.com/2026/11/30/politics/supreme-court-georgia-tech": 1796135532,
-    "https://cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html": 1796135536,
-    "https://cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html": 1796135540,
-    "https://cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html": 1796135543,
-    "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center": 1796135547,
-    "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal": 1796135552,
-    "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs": 1796135555,
-    "https://theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi": 1796135559,
-    "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": 1796135563,
-    "https://bbc.com/sport/football/articles/cmj4r1wrg8pyo": 1796135567,
-    "https://cnn.com/2026/11/30/politics/netanyahu-eisenkot-israel-regional-impact-mcgurk": 1796135571,
     "https://bbc.com/news/articles/cw808xlmz5e7o": 1796257474,
     "https://cnn.com/2026/12/01/politics/caleb-vitello-ice-training-trump": 1796257479,
     "https://cnbc.com/2026/12/01/warren-buffett-death-live-updates.html": 1796257482,
@@ -456,338 +432,21 @@
     "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training": 1798669423,
     "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": 1798669427,
     "https://bbc.com/sport/cricket/articles/cmy44l71k8ezo": 1798669432,
-    "https://bbc.com/sport/football/articles/c3dxx25428v0o": 1798669438
+    "https://bbc.com/sport/football/articles/c3dxx25428v0o": 1798669438,
+    "https://cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl": 1798735792,
+    "https://cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout": 1798735796,
+    "https://cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html": 1798735800,
+    "https://cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html": 1798735804,
+    "https://cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html": 1798735807,
+    "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": 1798735811,
+    "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes": 1798735814,
+    "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks": 1798735818,
+    "https://theverge.com/tech/1063368/art-2026-best": 1798735821,
+    "https://bbc.com/news/articles/c6877pgrel7jo": 1798735825,
+    "https://bbc.com/news/articles/cvzeede52dldo": 1798735828,
+    "https://bbc.com/sport/cricket/articles/c9gkkmln345po": 1798735832
   },
   "titulos": [
-    {
-      "tokens": [
-        "debris",
-        "houthi",
-        "intercepted",
-        "kills",
-        "missile",
-        "officials",
-        "riyadh",
-        "say",
-        "two",
-        "women"
-      ],
-      "ts": 1798469365
-    },
-    {
-      "tokens": [
-        "attack",
-        "cnn",
-        "cuba",
-        "flexes",
-        "military",
-        "muscle",
-        "politics",
-        "potential",
-        "talk",
-        "us"
-      ],
-      "ts": 1798469369
-    },
-    {
-      "tokens": [
-        "cuba",
-        "fears",
-        "grow",
-        "navy",
-        "off",
-        "spotted",
-        "strike",
-        "warship"
-      ],
-      "ts": 1798469372
-    },
-    {
-      "tokens": [
-        "berkshire",
-        "buffett",
-        "children",
-        "control",
-        "now",
-        "remain"
-      ],
-      "ts": 1798469376
-    },
-    {
-      "tokens": [
-        "10",
-        "2027",
-        "ai",
-        "attack",
-        "bank",
-        "banks",
-        "central",
-        "miami",
-        "one",
-        "predictions",
-        "ubs",
-        "wild"
-      ],
-      "ts": 1798469380
-    },
-    {
-      "tokens": [
-        "build",
-        "building",
-        "first",
-        "plan",
-        "walls",
-        "west",
-        "your"
-      ],
-      "ts": 1798469385
-    },
-    {
-      "tokens": [
-        "2026",
-        "adoption",
-        "bitcoins",
-        "came",
-        "government",
-        "hefty",
-        "price",
-        "tag"
-      ],
-      "ts": 1798469389
-    },
-    {
-      "tokens": [
-        "2027",
-        "crypto",
-        "regulation",
-        "review",
-        "stake",
-        "us",
-        "whats",
-        "year"
-      ],
-      "ts": 1798469392
-    },
-    {
-      "tokens": [
-        "cleaner",
-        "creating",
-        "fertiliser",
-        "lab",
-        "lightning",
-        "made"
-      ],
-      "ts": 1798469397
-    },
-    {
-      "tokens": [
-        "academy",
-        "caravans",
-        "f1",
-        "glory",
-        "las",
-        "palmowski",
-        "road",
-        "vegas"
-      ],
-      "ts": 1798469401
-    },
-    {
-      "tokens": [
-        "all",
-        "cnn",
-        "doesnt",
-        "finish",
-        "getting",
-        "require",
-        "stronger"
-      ],
-      "ts": 1798469405
-    },
-    {
-      "tokens": [
-        "attacking",
-        "brothers",
-        "chuckle",
-        "defending",
-        "fluid",
-        "moves",
-        "opinions",
-        "your"
-      ],
-      "ts": 1798469409
-    },
-    {
-      "tokens": [
-        "attack",
-        "chief",
-        "cnn",
-        "eisenkot",
-        "first",
-        "hezbollah",
-        "israel",
-        "kills",
-        "major",
-        "military",
-        "office",
-        "since",
-        "took"
-      ],
-      "ts": 1798469509
-    },
-    {
-      "tokens": [
-        "christmas",
-        "cnn",
-        "drones",
-        "ends",
-        "missiles",
-        "pummel",
-        "russian",
-        "truce",
-        "ukraine"
-      ],
-      "ts": 1798469515
-    },
-    {
-      "tokens": [
-        "changed",
-        "economy",
-        "inflation",
-        "investors",
-        "level",
-        "little",
-        "state",
-        "treasury",
-        "weigh",
-        "yields"
-      ],
-      "ts": 1798469523
-    },
-    {
-      "tokens": [
-        "2027",
-        "ai",
-        "airbnb",
-        "cybersecurity",
-        "early",
-        "heitzmann",
-        "investor",
-        "makes",
-        "my",
-        "play",
-        "rick",
-        "top",
-        "weaponized"
-      ],
-      "ts": 1798469527
-    },
-    {
-      "tokens": [
-        "1",
-        "annual",
-        "bond",
-        "document",
-        "fiscal",
-        "government",
-        "japan",
-        "keep",
-        "next",
-        "sales",
-        "shows",
-        "steady",
-        "trillion",
-        "year"
-      ],
-      "ts": 1798469530
-    },
-    {
-      "tokens": [
-        "2",
-        "cracks",
-        "crypto",
-        "eus",
-        "mica",
-        "register",
-        "rollout",
-        "shows",
-        "years"
-      ],
-      "ts": 1798469534
-    },
-    {
-      "tokens": [
-        "breach",
-        "ethereum",
-        "exit",
-        "following",
-        "launchnodes",
-        "lido",
-        "operator",
-        "security",
-        "validators"
-      ],
-      "ts": 1798469548
-    },
-    {
-      "tokens": [
-        "bitcoin",
-        "can",
-        "mainstream",
-        "revolutionary",
-        "stay",
-        "went"
-      ],
-      "ts": 1798469551
-    },
-    {
-      "tokens": [
-        "biggest",
-        "country",
-        "headlines",
-        "west",
-        "year"
-      ],
-      "ts": 1798469555
-    },
-    {
-      "tokens": [
-        "actors",
-        "ai",
-        "being",
-        "dubbed",
-        "existence",
-        "fear",
-        "german",
-        "voice"
-      ],
-      "ts": 1798469559
-    },
-    {
-      "tokens": [
-        "blasts",
-        "cnn",
-        "deadly",
-        "election",
-        "factory",
-        "presidential",
-        "serbia",
-        "votes",
-        "wake"
-      ],
-      "ts": 1798469564
-    },
-    {
-      "tokens": [
-        "celtic",
-        "chiakha",
-        "gossip",
-        "links",
-        "move",
-        "ready"
-      ],
-      "ts": 1798469570
-    },
     {
       "tokens": [
         "assassination",
@@ -1118,6 +777,168 @@
         "world"
       ],
       "ts": 1798669438
+    },
+    {
+      "tokens": [
+        "because",
+        "hotel",
+        "israel",
+        "living",
+        "netanyahu",
+        "official",
+        "pm",
+        "residence",
+        "vacate",
+        "won"
+      ],
+      "ts": 1798735792
+    },
+    {
+      "tokens": [
+        "cuba",
+        "deal",
+        "delivered",
+        "following",
+        "less",
+        "live",
+        "make",
+        "our",
+        "strikes",
+        "terms",
+        "trump",
+        "updates",
+        "us",
+        "willing"
+      ],
+      "ts": 1798735796
+    },
+    {
+      "tokens": [
+        "apologizes",
+        "calling",
+        "ceo",
+        "clients",
+        "crazies",
+        "de",
+        "gucci",
+        "kering",
+        "meo",
+        "top"
+      ],
+      "ts": 1798735800
+    },
+    {
+      "tokens": [
+        "2027",
+        "commercial",
+        "estate",
+        "investors",
+        "opportunity",
+        "real",
+        "see",
+        "where"
+      ],
+      "ts": 1798735804
+    },
+    {
+      "tokens": [
+        "2026",
+        "bankruptcies",
+        "high",
+        "hit",
+        "record",
+        "restaurant"
+      ],
+      "ts": 1798735807
+    },
+    {
+      "tokens": [
+        "bitcoin",
+        "clearinghouse",
+        "coinbase",
+        "need",
+        "perpetuals"
+      ],
+      "ts": 1798735811
+    },
+    {
+      "tokens": [
+        "49k",
+        "bitcoin",
+        "brace",
+        "fed",
+        "markets",
+        "minutes",
+        "price",
+        "tests"
+      ],
+      "ts": 1798735814
+    },
+    {
+      "tokens": [
+        "aims",
+        "co",
+        "founder",
+        "make",
+        "privacy",
+        "proofs",
+        "quantum",
+        "resistant",
+        "weeks",
+        "within",
+        "zcash"
+      ],
+      "ts": 1798735818
+    },
+    {
+      "tokens": [
+        "2026",
+        "art",
+        "verge",
+        "year"
+      ],
+      "ts": 1798735821
+    },
+    {
+      "tokens": [
+        "ai",
+        "apologises",
+        "audio",
+        "boss",
+        "calling",
+        "humans",
+        "leaked",
+        "meta",
+        "slur",
+        "stupid",
+        "using"
+      ],
+      "ts": 1798735825
+    },
+    {
+      "tokens": [
+        "cancellation",
+        "china",
+        "despite",
+        "dune",
+        "film",
+        "part",
+        "premiere",
+        "released",
+        "three"
+      ],
+      "ts": 1798735828
+    },
+    {
+      "tokens": [
+        "brook",
+        "discuss",
+        "england",
+        "moving",
+        "order",
+        "root"
+      ],
+      "ts": 1798735832
     }
   ]
 }
