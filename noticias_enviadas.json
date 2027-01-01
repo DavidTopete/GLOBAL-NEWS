@@ -444,172 +444,21 @@
     "https://theverge.com/tech/1063368/art-2026-best": 1798735821,
     "https://bbc.com/news/articles/c6877pgrel7jo": 1798735825,
     "https://bbc.com/news/articles/cvzeede52dldo": 1798735828,
-    "https://bbc.com/sport/cricket/articles/c9gkkmln345po": 1798735832
+    "https://bbc.com/sport/cricket/articles/c9gkkmln345po": 1798735832,
+    "https://cnn.com/us/2026-in-review": 1798822640,
+    "https://cnn.com/2026/12/31/business/trump-china-car-ban-hnk": 1798822644,
+    "https://cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html": 1798822648,
+    "https://cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": 1798822652,
+    "https://cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html": 1798822655,
+    "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents": 1798822659,
+    "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock": 1798822663,
+    "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return": 1798822666,
+    "https://bbc.com/sport/football/articles/cmx22eqvyr2do": 1798822670,
+    "https://bbc.com/sport/ice-hockey/articles/c60eegg78dr0o": 1798822673,
+    "https://bbc.com/sport/articles/c6n88071xg8ro": 1798822677,
+    "https://bbc.com/sport/articles/cq2eew1494k4o": 1798822680
   },
   "titulos": [
-    {
-      "tokens": [
-        "assassination",
-        "bbc",
-        "chief",
-        "fears",
-        "hamas",
-        "israel",
-        "official",
-        "palestinian",
-        "protection",
-        "put",
-        "tells",
-        "turkey",
-        "under"
-      ],
-      "ts": 1798486277
-    },
-    {
-      "tokens": [
-        "50",
-        "bases",
-        "boost",
-        "cnn",
-        "japan",
-        "military",
-        "support",
-        "us"
-      ],
-      "ts": 1798486283
-    },
-    {
-      "tokens": [
-        "live",
-        "market",
-        "stock",
-        "today",
-        "updates"
-      ],
-      "ts": 1798486286
-    },
-    {
-      "tokens": [
-        "altimeters",
-        "back",
-        "buying",
-        "cheap",
-        "coreweave",
-        "gerstner",
-        "got",
-        "ignore",
-        "nvidia",
-        "stocks",
-        "too"
-      ],
-      "ts": 1798486290
-    },
-    {
-      "tokens": [
-        "2027",
-        "bitcoin",
-        "challenge",
-        "concerns",
-        "cycle",
-        "demand",
-        "faces",
-        "four",
-        "hikes",
-        "institutional",
-        "major",
-        "quantum",
-        "rate",
-        "test",
-        "year"
-      ],
-      "ts": 1798486296
-    },
-    {
-      "tokens": [
-        "10b",
-        "2026",
-        "crypto",
-        "question",
-        "safe",
-        "where"
-      ],
-      "ts": 1798486299
-    },
-    {
-      "tokens": [
-        "50k",
-        "bitcoin",
-        "bottom",
-        "glassnode",
-        "market",
-        "taps",
-        "warns"
-      ],
-      "ts": 1798486302
-    },
-    {
-      "tokens": [
-        "6",
-        "biggest",
-        "crypto",
-        "questions",
-        "security",
-        "year"
-      ],
-      "ts": 1798486308
-    },
-    {
-      "tokens": [
-        "gets",
-        "os3",
-        "overhaul",
-        "r1",
-        "rabbit",
-        "rebirth",
-        "software"
-      ],
-      "ts": 1798486317
-    },
-    {
-      "tokens": [
-        "glasses",
-        "meta",
-        "netherlands",
-        "ordered",
-        "selling",
-        "smart",
-        "stop"
-      ],
-      "ts": 1798486320
-    },
-    {
-      "tokens": [
-        "ballistic",
-        "cnn",
-        "first",
-        "inside",
-        "missile",
-        "own",
-        "russia",
-        "strikes",
-        "time",
-        "ukraine",
-        "using",
-        "zelensky"
-      ],
-      "ts": 1798486328
-    },
-    {
-      "tokens": [
-        "asylum",
-        "cycling",
-        "elite",
-        "hotel",
-        "seeker",
-        "team"
-      ],
-      "ts": 1798486335
-    },
     {
       "tokens": [
         "against",
@@ -939,6 +788,162 @@
         "root"
       ],
       "ts": 1798735832
+    },
+    {
+      "tokens": [
+        "all",
+        "crazy",
+        "went",
+        "year"
+      ],
+      "ts": 1798822640
+    },
+    {
+      "tokens": [
+        "15",
+        "banning",
+        "business",
+        "cars",
+        "chinese",
+        "cnn",
+        "law",
+        "signs",
+        "trump",
+        "us",
+        "years"
+      ],
+      "ts": 1798822644
+    },
+    {
+      "tokens": [
+        "cyber",
+        "dropped",
+        "even",
+        "faster",
+        "hassett",
+        "nsa",
+        "risks",
+        "security",
+        "upgrades",
+        "urges"
+      ],
+      "ts": 1798822648
+    },
+    {
+      "tokens": [
+        "chokepoint",
+        "deploy",
+        "houthis",
+        "military",
+        "mines",
+        "oil",
+        "red",
+        "saudi",
+        "sea",
+        "southern"
+      ],
+      "ts": 1798822652
+    },
+    {
+      "tokens": [
+        "2027",
+        "ai",
+        "card",
+        "forecast",
+        "home",
+        "housing",
+        "market",
+        "mortgage",
+        "prices",
+        "rates",
+        "wild"
+      ],
+      "ts": 1798822655
+    },
+    {
+      "tokens": [
+        "19",
+        "attackers",
+        "bittensor",
+        "hacker",
+        "incidents",
+        "linked",
+        "serial",
+        "wallets"
+      ],
+      "ts": 1798822659
+    },
+    {
+      "tokens": [
+        "crypto",
+        "deadlock",
+        "draws",
+        "firms",
+        "latvia",
+        "licenses",
+        "mica",
+        "polish",
+        "seeking"
+      ],
+      "ts": 1798822663
+    },
+    {
+      "tokens": [
+        "11",
+        "2019",
+        "active",
+        "addresses",
+        "bitcoin",
+        "fall",
+        "lowest",
+        "since",
+        "week"
+      ],
+      "ts": 1798822666
+    },
+    {
+      "tokens": [
+        "fan",
+        "nippa",
+        "predictions",
+        "singer",
+        "songwriter",
+        "spurs",
+        "sutton"
+      ],
+      "ts": 1798822670
+    },
+    {
+      "tokens": [
+        "chasing",
+        "devils",
+        "dream",
+        "legend",
+        "lord",
+        "nhl"
+      ],
+      "ts": 1798822673
+    },
+    {
+      "tokens": [
+        "best",
+        "country",
+        "matched",
+        "saints",
+        "team",
+        "third"
+      ],
+      "ts": 1798822677
+    },
+    {
+      "tokens": [
+        "hearts",
+        "no",
+        "passing",
+        "penetration",
+        "quick"
+      ],
+      "ts": 1798822680
     }
   ]
 }
